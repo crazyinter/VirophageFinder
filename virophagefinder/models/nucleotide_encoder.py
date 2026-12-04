@@ -94,8 +94,11 @@ class NucleotideEncoder(nn.Module):
             from mamba_ssm.ops.triton.layernorm import RMSNorm
         except ImportError:
             raise ImportError(
-                "mamba-ssm is required for Mamba-2 backbone. "
-                "Install with: pip install mamba-ssm causal-conv1d"
+                "The Mamba-2 backbone needs the optional CUDA-only packages "
+                "mamba-ssm and causal-conv1d (a working nvcc toolchain is "
+                "required). Install them with: pip install -e '.[mamba]'. "
+                "On CPU-only machines keep the default backbone='dnabert_s', "
+                "which does not require these packages."
             )
 
         self.tokenizer = None  # Mamba uses raw one-hot or learned embedding

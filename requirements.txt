@@ -15,9 +15,11 @@ peft>=0.6.0  # LoRA fine-tuning
 # ESM2 installed via fair-esm or transformers
 fair-esm>=2.0.0
 
-# Mamba (optional, for long-sequence backbone)
-# mamba-ssm>=1.2.0  # requires CUDA, install separately if needed
-causal-conv1d>=1.1.0  # dependency for mamba-ssm
+# Mamba (optional CUDA-only backbone, NOT installed by default).
+# Both packages require a working CUDA toolchain (nvcc) and are pulled in
+# only through the "mamba" extra; the default DNABERT-S path does not need them.
+# mamba-ssm>=1.2.0
+# causal-conv1d>=1.1.0  # transitive dependency of mamba-ssm only
 
 # Bioinformatics
 biopython>=1.81

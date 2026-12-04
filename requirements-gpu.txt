@@ -1,0 +1,9 @@
+# Full GPU dependencies (CUDA-enabled torch wheel).
+# Install torch first following https://pytorch.org/get-started for your CUDA
+# version, then: pip install -r requirements-gpu.txt
+-r requirements.txt
+
+# Optional Mamba-2 backbone (requires nvcc + a CUDA toolchain).
+# Uncomment or install via the extra: pip install -e ".[mamba]"
+# mamba-ssm>=1.2.0
+# causal-conv1d>=1.1.0

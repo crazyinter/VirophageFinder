@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "virophagefinder"
+version = "0.1.0"
+description = "Multi-modal deep learning framework for identifying virophages in metagenomic data"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "VirophageFinder Team" }]
+keywords = ["virophage", "metagenomics", "deep learning", "bioinformatics", "ESM-2", "DNABERT"]
+
+# Core, CUDA-free dependencies. The default DNABERT-S + ESM-2 path runs on
+# both CPU and GPU; torch itself is platform-agnostic at install time.
+dependencies = [
+    "torch>=2.0.0",
+    "transformers>=4.35.0",
+    "datasets>=2.14.0",
+    "tokenizers>=0.14.0",
+    "accelerate>=0.24.0",
+    "peft>=0.6.0",
+    "fair-esm>=2.0.0",
+    "biopython>=1.81",
+    "pyfaidx>=0.7.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scipy>=1.10.0",
+    "scikit-learn>=1.3.0",
+    "torch-geometric>=2.4.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.65.0",
+    "rich>=13.0.0",
+    "click>=8.1.0",
+    "omegaconf>=2.3.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+]
+
+[project.optional-dependencies]
+# CPU-only convenience install (same core deps, documented for clarity).
+cpu = [
+    "torch>=2.0.0",
+    "torch-geometric>=2.4.0",
+]
+# Logging extras not needed for inference.
+log = ["wandb>=0.15.0", "tensorboard>=2.14.0"]
+# Optional Mamba-2 backbone: CUDA toolchain (nvcc) required. Kept out of the
+# default install so CPU / no-nvcc machines never fail on causal-conv1d.
+mamba = [
+    "mamba-ssm>=1.2.0",
+    "causal-conv1d>=1.1.0",
+]
+dev = ["pytest>=7.0", "pytest-cov"]
+
+[project.scripts]
+virophagefinder = "virophagefinder.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["virophagefinder*"]
+
+[tool.setuptools.package-data]
+virophagefinder = ["py.typed"]

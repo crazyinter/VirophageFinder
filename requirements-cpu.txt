@@ -1,0 +1,43 @@
+# CPU-only dependencies. Installable on machines without CUDA / nvcc.
+# torch is installed from the default index (CPU wheel) or the PyTorch CPU
+# index; see README "CPU installation". No mamba-ssm / causal-conv1d here.
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# HuggingFace
+transformers>=4.35.0
+datasets>=2.14.0
+tokenizers>=0.14.0
+accelerate>=0.24.0
+peft>=0.6.0
+
+# ESM (used via transformers; fair-esm optional)
+fair-esm>=2.0.0
+
+# Bioinformatics
+biopython>=1.81
+pyfaidx>=0.7.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# Graph neural networks (pure-Python PyG; skip compiled torch-scatter/torch-sparse)
+torch-geometric>=2.4.0
+
+# Configuration and logging
+pyyaml>=6.0
+tensorboard>=2.14.0
+tqdm>=4.65.0
+
+# Utilities
+rich>=13.0.0
+click>=8.1.0
+omegaconf>=2.3.0
+
+# Evaluation
+matplotlib>=3.7.0
+seaborn>=0.12.0
