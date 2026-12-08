@@ -21,7 +21,7 @@ unlabeled viral contigs compensates for the small labeled set.
 There are two distinct ways to use this repository. Pick one and follow it end
 to end; each is written as a numbered, non-expert walkthrough.
 
-- **(A) Inference with a released checkpoint** — classify your own contigs. No
+- **(A) Inference with a trained checkpoint** — classify your own contigs. No
   training required.
 - **(B) Training from scratch** — build the processed data and train the model.
 
@@ -78,43 +78,27 @@ CUDA machine:
 pip install -e ".[mamba]"
 ```
 
-## Model weights and where to put them
+## Model weights
 
-The released checkpoint is a lightweight **adapter** (LoRA parameters plus the
-task layers). The frozen base weights are reconstructed from the pretrained
-backbones at load time, so the file is small.
+The trained checkpoint (LoRA parameters plus the task layers; the frozen base
+weights are reconstructed from the pretrained backbones at load time) and the
+processed data manifest are released through the project repository and the
+Data Availability statement. Place the downloaded checkpoint in the
+`checkpoints/` folder at the repository root and pass its path to the
+prediction script with `--checkpoint`.
 
-- File: `adapter.pt` (~19 MB)
-- Direct download link:
-  `https://github.com/crazyinter/VirophageFinder/releases/download/v1.0/adapter.pt`
-- Release page:
-  `https://github.com/crazyinter/VirophageFinder/releases/tag/v1.0`
-- Place it at the fixed path **`checkpoints/adapter.pt`** relative to the
-  repository root.
-
-Download it from the command line:
-
-```bash
-mkdir -p checkpoints
-curl -L -o checkpoints/adapter.pt \
-  https://github.com/crazyinter/VirophageFinder/releases/download/v1.0/adapter.pt
-```
-
-Alternatively, open the link in a browser, save the file, and move it into a
-`checkpoints/` folder you create in the repository root.
-
-## (A) Inference with a released checkpoint
+## (A) Inference with a trained checkpoint
 
 1. Complete **Installation** above and confirm the conda environment is active.
-2. Create the checkpoint folder and download the adapter to the exact path
-   `checkpoints/adapter.pt` (see the previous section).
+2. Place the released checkpoint in the `checkpoints/` folder (see the
+   previous section) and pass its path to `--checkpoint`.
 3. Put your contigs in a FASTA file, for example `my_contigs.fasta`.
 4. Run prediction:
 
    ```bash
    python scripts/predict.py \
        --input my_contigs.fasta \
-       --checkpoint checkpoints/adapter.pt \
+       --checkpoint checkpoints/best_model.pt \
        --output predictions.csv \
        --threshold 0.5
    ```
@@ -205,7 +189,7 @@ VirophageFinder/
 
 - Fixed random seed (42), genus-level splits, and augmentation applied after
   splitting.
-- The released adapter, training history, and the commands above reproduce the
+- The checkpoint, training history, and the commands above reproduce the
   training and inference pipeline end to end.
 - `reproduce/verify_masking_n.py` recovers the positive-contig count (N = 885)
   of the controlled marker-masking experiment (Table 5) from the reported
