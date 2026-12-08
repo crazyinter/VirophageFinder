@@ -8,6 +8,19 @@ from transformers import AutoModel, AutoTokenizer
 from peft import LoraConfig, get_peft_model
 
 
+def _hidden_states(outputs) -> torch.Tensor:
+    """Extract the hidden-state tensor from plain or PEFT-wrapped outputs.
+
+    DNABERT-S returns an object with ``last_hidden_state``; once wrapped by
+    PEFT its forward can return a tuple whose first element is the tensor.
+    """
+    if hasattr(outputs, "last_hidden_state"):
+        return outputs.last_hidden_state
+    if isinstance(outputs, tuple):
+        return outputs[0]
+    raise TypeError(f"Cannot extract hidden states from {type(outputs)!r}")
+
+
 class NucleotideEncoder(nn.Module):
     """Encode nucleotide sequences using a genomic foundation model.
 
@@ -149,7 +162,7 @@ class NucleotideEncoder(nn.Module):
                             input_ids=window_ids, attention_mask=attention_mask
                         )
                     # <[BOS_never_used_51bce0c785ca2f68081bfa7d91973934]> token representation
-                    cls_emb = outputs.last_hidden_state[0, 0, :]
+                    cls_emb = _hidden_states(outputs)[0, 0, :]
                     window_embeddings.append(cls_emb)
 
                 if window_embeddings:
@@ -171,7 +184,7 @@ class NucleotideEncoder(nn.Module):
                 with torch.no_grad() if not self.training else torch.enable_grad():
                     outputs = self.model(**inputs)
 
-                seq_embedding = outputs.last_hidden_state[0, 0, :]
+                seq_embedding = _hidden_states(outputs)[0, 0, :]
 
             batch_embeddings.append(seq_embedding)
 

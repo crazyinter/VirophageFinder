@@ -151,6 +151,7 @@ class ProteinEncoder(nn.Module):
         all_contig_embeddings = []
         all_protein_logits = []
         all_attention_weights = []
+        all_per_protein_embeddings = []
 
         for i in range(batch_size):
             # Get valid proteins for this contig
@@ -181,12 +182,19 @@ class ProteinEncoder(nn.Module):
             if n_valid > 0:
                 padded_attn[:n_valid] = attn_weights[:n_valid]
 
+            # Pad raw per-protein embeddings for the graph nodes
+            padded_embeddings = torch.zeros(max_proteins, self.hidden_dim, device=device)
+            if n_valid > 0:
+                padded_embeddings[:n_valid] = protein_embeddings[:n_valid]
+
             all_contig_embeddings.append(contig_embedding)
             all_protein_logits.append(padded_logits)
             all_attention_weights.append(padded_attn)
+            all_per_protein_embeddings.append(padded_embeddings)
 
         return {
             "contig_embedding": torch.stack(all_contig_embeddings),
             "protein_logits": torch.stack(all_protein_logits),
             "attention_weights": torch.stack(all_attention_weights),
+            "per_protein_embeddings": torch.stack(all_per_protein_embeddings),
         }

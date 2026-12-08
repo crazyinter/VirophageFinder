@@ -4,9 +4,9 @@
 model:
   # Protein modality (ESM2-3B)
   protein:
-    model_name: "facebook/esm2_t48_15B_UR50D"  # ESM2-3B (use esm2_t36_3B_UR50D for 3B)
-    # For smaller GPU: "facebook/esm2_t33_650M_UR50D"
-    hidden_dim: 2560  # ESM2-3B hidden size; 1280 for 650M
+    model_name: "facebook/esm2_t36_3B_UR50D"  # ESM2-3B, hidden size 2560
+    # For smaller GPUs use "facebook/esm2_t33_650M_UR50D" with hidden_dim 1280
+    hidden_dim: 2560
     proj_dim: 512
     lora:
       enabled: true

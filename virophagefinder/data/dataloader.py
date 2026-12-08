@@ -19,6 +19,7 @@ def create_dataloaders(
     augment_train: bool = True,
     augment_config: Optional[Dict] = None,
     pin_memory: bool = True,
+    hmm_path: Optional[str] = None,
 ) -> Dict[str, DataLoader]:
     """Create train/val/test DataLoaders.
 
@@ -45,6 +46,7 @@ def create_dataloaders(
         max_proteins=max_proteins,
         augment=augment_train,
         augment_config=augment_config,
+        hmm_path=hmm_path,
     )
 
     val_dataset = VirophageDataset(
@@ -53,6 +55,7 @@ def create_dataloaders(
         min_contig_length=min_contig_length,
         max_proteins=max_proteins,
         augment=False,
+        hmm_path=hmm_path,
     )
 
     train_loader = DataLoader(
@@ -84,6 +87,7 @@ def create_dataloaders(
             min_contig_length=min_contig_length,
             max_proteins=max_proteins,
             augment=False,
+            hmm_path=hmm_path,
         )
         test_loader = DataLoader(
             test_dataset,

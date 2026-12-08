@@ -61,6 +61,12 @@ def parse_args():
         help="Device (cuda or cpu)",
     )
     parser.add_argument(
+        "--hmm_path",
+        type=str,
+        default=None,
+        help="Path to the concatenated marker HMM file for protein-type annotation",
+    )
+    parser.add_argument(
         "--seed",
         type=int,
         default=42,
@@ -109,6 +115,7 @@ def main():
         max_proteins=config["model"]["protein"].get("max_proteins_per_contig", 50),
         augment_train=data_cfg.get("augmentation", {}).get("enabled", True),
         pin_memory=data_cfg.get("pin_memory", True),
+        hmm_path=args.hmm_path,
     )
 
     print(f"  Train: {len(loaders['train'].dataset)} samples")

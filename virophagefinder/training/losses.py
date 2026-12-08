@@ -83,17 +83,23 @@ class VirophageLoss(nn.Module):
         # Main focal loss
         main_loss = self.focal_loss(outputs["logits"], labels)
 
-        # Protein auxiliary loss (only for valid proteins)
+        # Protein auxiliary loss (skip when no valid target to avoid NaN)
         protein_logits = outputs["protein_logits"]  # (B, max_proteins, 4)
         B, P, C = protein_logits.shape
-        protein_loss = self.ce_loss(
-            protein_logits.reshape(B * P, C),
-            protein_types.reshape(B * P),
-        )
+        if (protein_types != -1).any():
+            protein_loss = self.ce_loss(
+                protein_logits.reshape(B * P, C),
+                protein_types.reshape(B * P),
+            )
+        else:
+            protein_loss = main_loss.new_zeros(())
 
-        # Phylum auxiliary loss (only for virophage samples)
+        # Phylum auxiliary loss (skip when no virophage carries a phylum label)
         phylum_logits = outputs["phylum_logits"]  # (B, num_phylum)
-        phylum_loss = self.ce_loss(phylum_logits, phylums)
+        if (phylums != -1).any():
+            phylum_loss = self.ce_loss(phylum_logits, phylums)
+        else:
+            phylum_loss = main_loss.new_zeros(())
 
         # Total loss
         total_loss = (

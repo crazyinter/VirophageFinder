@@ -135,30 +135,9 @@ class VirophageFinderModel(nn.Module):
         nucleotide_out = self.nucleotide_encoder(sequences, device)
         nucleotide_embedding = nucleotide_out["embedding"]
 
-        # 3. Graph modality (uses protein embeddings as node features)
-        # Need per-protein embeddings for graph nodes
-        batch_size = len(sequences)
-        max_proteins = protein_masks.shape[1]
-        node_features = torch.zeros(
-            batch_size, max_proteins, self.config["model"]["graph"]["node_feature_dim"],
-            device=device,
-        )
-
-        # Re-encode proteins to get per-protein embeddings for graph
-        # (protein_encoder already computed these internally but only returned pooled)
-        # We use the attention weights to approximate, but for graph we need raw embeddings
-        # In practice, protein_encoder should also return per-protein embeddings
-        # Here we project a pooled representation as placeholder
-        # The actual implementation should return per-protein embeddings from encode_proteins
-        for i in range(batch_size):
-            valid_mask = protein_masks[i].bool()
-            n_valid = valid_mask.sum().item()
-            if n_valid > 0:
-                # Use protein_logits hidden state as proxy (simplified)
-                # Full implementation would return per-protein embeddings from encoder
-                node_features[i, :n_valid] = self.graph_node_proj(
-                    torch.randn(n_valid, self.config["model"]["protein"]["hidden_dim"], device=device)
-                )
+        # 3. Graph modality (real per-protein ESM2 embeddings as node features)
+        per_protein_embeddings = protein_out["per_protein_embeddings"]
+        node_features = self.graph_node_proj(per_protein_embeddings)
 
         graph_out = self.graph_encoder(node_features, gene_coords, protein_masks, device)
         graph_embedding = graph_out["graph_embedding"]

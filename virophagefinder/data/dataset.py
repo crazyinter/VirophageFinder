@@ -9,6 +9,7 @@ from torch.utils.data import Dataset
 from Bio import SeqIO
 
 from ..utils.gene_prediction import predict_genes
+from ..utils.protein_annotation import annotate_protein_types
 from .augmentation import SequenceAugmentor
 
 
@@ -32,6 +33,7 @@ class VirophageDataset(Dataset):
         augment: bool = False,
         augment_config: Optional[Dict] = None,
         label_file: Optional[str] = None,
+        hmm_path: Optional[str] = None,
     ):
         """
         Args:
@@ -42,12 +44,14 @@ class VirophageDataset(Dataset):
             augment: Whether to apply data augmentation
             augment_config: Configuration for augmentation
             label_file: Optional JSON file with labels (if not in FASTA headers)
+            hmm_path: Optional marker HMM file for real protein-type annotation
         """
         self.data_dir = data_dir
         self.max_contig_length = max_contig_length
         self.min_contig_length = min_contig_length
         self.max_proteins = max_proteins
         self.augment = augment
+        self.hmm_path = hmm_path
 
         if augment and augment_config:
             self.augmentor = SequenceAugmentor(**augment_config)
@@ -138,8 +142,10 @@ class VirophageDataset(Dataset):
             gene_coords = [gene_coords[i] for i in keep_idx]
 
         # Protein type labels (for auxiliary loss): 0=MCP, 1=ATPase, 2=protease, 3=other
-        # In practice, this would come from annotation; here default to other
-        protein_types = [3] * len(protein_seqs)
+        if self.hmm_path:
+            protein_types = annotate_protein_types(protein_seqs, self.hmm_path)
+        else:
+            protein_types = [3] * len(protein_seqs)
 
         return {
             "id": sample["id"],
