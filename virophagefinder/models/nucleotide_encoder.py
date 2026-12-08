@@ -50,6 +50,7 @@ class NucleotideEncoder(nn.Module):
         mamba_expand: int = 2,
         mamba_n_layers: int = 8,
         mamba_dropout: float = 0.1,
+        dtype: str = "bf16",
     ):
         super().__init__()
         self.backbone = backbone
@@ -58,6 +59,7 @@ class NucleotideEncoder(nn.Module):
         self.max_length = max_length
         self.sliding_window = sliding_window
         self.window_step = window_step
+        self.tdtype = torch.bfloat16 if dtype == "bf16" else torch.float32
 
         if backbone == "dnabert_s":
             self._init_dnabert(
@@ -85,18 +87,32 @@ class NucleotideEncoder(nn.Module):
     ):
         """Initialize DNABERT-S model with LoRA."""
         self.tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
-        self.model = AutoModel.from_pretrained(model_name, trust_remote_code=True)
+        self.model = AutoModel.from_pretrained(
+            model_name, trust_remote_code=True, torch_dtype=self.tdtype
+        )
 
         if lora_enabled:
             lora_config = LoraConfig(
                 r=lora_r,
                 lora_alpha=lora_alpha,
-                target_modules=lora_target_modules or ["query", "value"],
+                target_modules=lora_target_modules or ["Wqkv"],
                 lora_dropout=lora_dropout,
                 bias="none",
                 task_type="FEATURE_EXTRACTION",
             )
             self.model = get_peft_model(self.model, lora_config)
+
+        try:
+            base = self.model
+            for attr in ("base_model", "model"):
+                if hasattr(base, attr):
+                    base = getattr(base, attr)
+            if hasattr(base, "model"):
+                base = base.model
+            base.gradient_checkpointing_enable()
+            base.enable_input_require_grads()
+        except Exception as exc:
+            print(f"[nucleotide_encoder] gradient checkpointing unavailable: {exc}")
 
     def _init_mamba2(
         self, d_model, d_state, d_conv, expand, n_layers, dropout,

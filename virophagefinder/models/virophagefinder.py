@@ -39,6 +39,9 @@ class VirophageFinderModel(nn.Module):
             lora_dropout=protein_cfg["lora"]["dropout"],
             lora_target_modules=protein_cfg["lora"]["target_modules"],
             max_proteins=protein_cfg.get("max_proteins_per_contig", 50),
+            max_protein_length=protein_cfg.get("max_protein_length", 512),
+            micro_batch_proteins=protein_cfg.get("micro_batch_proteins", 2),
+            dtype=protein_cfg.get("dtype", "bf16"),
         )
 
         # Nucleotide modality
@@ -63,6 +66,7 @@ class VirophageFinderModel(nn.Module):
             mamba_expand=mamba_cfg.get("expand", 2),
             mamba_n_layers=mamba_cfg.get("n_layers", 8),
             mamba_dropout=mamba_cfg.get("dropout", 0.1),
+            dtype=nuc_cfg.get("dtype", "bf16"),
         )
 
         # Graph modality

@@ -68,6 +68,8 @@ class VirophageDataset(Dataset):
         samples = []
         labels = {}
 
+        if label_file is None:
+            label_file = os.path.join(data_dir, "labels.json")
         if label_file and os.path.exists(label_file):
             with open(label_file) as f:
                 labels = json.load(f)

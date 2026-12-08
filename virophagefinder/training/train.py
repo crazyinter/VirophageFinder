@@ -8,7 +8,6 @@ from typing import Dict, Optional
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader
-from torch.cuda.amp import GradScaler, autocast
 from transformers import get_cosine_schedule_with_warmup
 
 from ..evaluation.metrics import compute_metrics
@@ -54,6 +53,9 @@ class Trainer:
 
         # Optimizer with hierarchical learning rates
         backbone_params, new_params = model.get_trainable_params()
+        self.trainable_param_names = {
+            n for n, p in model.named_parameters() if p.requires_grad
+        }
         train_cfg = config["training"]
         self.optimizer = torch.optim.AdamW(
             [
@@ -78,8 +80,11 @@ class Trainer:
         )
 
         # Mixed precision
-        self.use_amp = train_cfg.get("mixed_precision", "fp16") in ["fp16", "bf16"]
-        self.scaler = GradScaler(enabled=self.use_amp)
+        mp = train_cfg.get("mixed_precision", "fp16")
+        self.use_amp = mp in ["fp16", "bf16"]
+        self.amp_dtype = torch.bfloat16 if mp == "bf16" else torch.float16
+        # GradScaler is only required for fp16; bf16 is numerically stable without it.
+        self.scaler = torch.amp.GradScaler("cuda", enabled=(self.use_amp and mp == "fp16"))
 
         # Training state
         self.epochs = train_cfg["epochs"]
@@ -118,7 +123,8 @@ class Trainer:
             protein_masks = batch["protein_masks"].to(self.device)
 
             # Forward pass with mixed precision
-            with autocast(enabled=self.use_amp):
+            with torch.amp.autocast(device_type=self.device.type, dtype=self.amp_dtype,
+                          enabled=self.use_amp):
                 outputs = self.model(
                     sequences=batch["sequences"],
                     proteins=batch["proteins"],
@@ -133,7 +139,8 @@ class Trainer:
             self.scaler.scale(loss).backward()
 
             if (batch_idx + 1) % self.grad_accum_steps == 0:
-                self.scaler.unscale_(self.optimizer)
+                if self.scaler.is_enabled():
+                    self.scaler.unscale_(self.optimizer)
                 torch.nn.utils.clip_grad_norm_(
                     self.model.parameters(), self.max_grad_norm
                 )
@@ -169,7 +176,8 @@ class Trainer:
             labels = batch["labels"].to(self.device)
             protein_masks = batch["protein_masks"].to(self.device)
 
-            with autocast(enabled=self.use_amp):
+            with torch.amp.autocast(device_type=self.device.type, dtype=self.amp_dtype,
+                          enabled=self.use_amp):
                 outputs = self.model(
                     sequences=batch["sequences"],
                     proteins=batch["proteins"],
@@ -178,7 +186,7 @@ class Trainer:
                     device=self.device,
                 )
 
-            probs = outputs["probs"].squeeze(-1).cpu()
+            probs = outputs["probs"].squeeze(-1).detach().float().cpu()
             all_probs.append(probs)
             all_labels.append(labels.cpu())
 
@@ -239,14 +247,23 @@ class Trainer:
         print(f"\nTraining complete. Best Val F1: {self.best_metric:.4f}")
 
     def _save_checkpoint(self, epoch: int, metrics: Dict, is_best: bool):
-        """Save model checkpoint."""
+        """Save checkpoint. Only trainable LoRA adapters and task heads are
+        persisted; the frozen backbone weights are already on disk and are
+        re-attached at load time.
+        """
+        trainable_state = {
+            n: p.detach().cpu()
+            for n, p in self.model.state_dict().items()
+            if n in self.trainable_param_names
+        }
         checkpoint = {
             "epoch": epoch,
-            "model_state_dict": self.model.state_dict(),
+            "model_state_dict": trainable_state,
             "optimizer_state_dict": self.optimizer.state_dict(),
             "scheduler_state_dict": self.scheduler.state_dict(),
             "metrics": metrics,
             "config": self.config,
+            "trainable_only": True,
         }
 
         if is_best:

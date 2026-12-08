@@ -9,6 +9,30 @@ from Bio import SeqIO
 from Bio.Seq import Seq
 
 
+_PYRODIGAL_FINDER = None
+
+
+def _predict_pyrodigal(
+    sequence: str, min_protein_length: int
+) -> Tuple[List[Tuple[int, int, str]], List[str]]:
+    """Predict genes with the bundled pyrodigal Python binding (meta mode)."""
+    global _PYRODIGAL_FINDER
+    import pyrodigal
+
+    if _PYRODIGAL_FINDER is None:
+        _PYRODIGAL_FINDER = pyrodigal.GeneFinder(meta=True)
+
+    coords, proteins = [], []
+    for gene in _PYRODIGAL_FINDER.find_genes(sequence.encode()):
+        protein = gene.sequence()
+        if len(protein) < min_protein_length:
+            continue
+        strand = "+" if gene.strand >= 0 else "-"
+        coords.append((gene.begin - 1, gene.end, strand))
+        proteins.append(protein)
+    return coords, proteins
+
+
 def predict_genes(
     sequence: str,
     tool: str = "prodigal",
@@ -29,11 +53,16 @@ def predict_genes(
     if len(sequence) < 100:
         return [], []
 
+    # Prefer the pyrodigal binding (no external binary needed).
+    try:
+        return _predict_pyrodigal(sequence, min_protein_length)
+    except Exception:
+        pass
+
     if tool == "prodigal":
         try:
             return _predict_prodigal(sequence, min_protein_length)
         except (FileNotFoundError, subprocess.CalledProcessError, Exception):
-            # Fall back to heuristic if Prodigal is not available
             return _predict_heuristic(sequence, min_protein_length)
     else:
         return _predict_heuristic(sequence, min_protein_length)

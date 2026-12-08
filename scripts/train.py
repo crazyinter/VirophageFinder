@@ -157,7 +157,7 @@ def main():
         best_path = os.path.join(args.output_dir, "best_model.pt")
         if os.path.exists(best_path):
             checkpoint = torch.load(best_path, map_location="cpu")
-            model.load_state_dict(checkpoint["model_state_dict"])
+            model.load_state_dict(checkpoint["model_state_dict"], strict=False)
             model.to(trainer.device)
 
         # Evaluate
