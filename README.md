@@ -80,12 +80,21 @@ pip install -e ".[mamba]"
 
 ## Model weights
 
-The trained checkpoint (LoRA parameters plus the task layers; the frozen base
-weights are reconstructed from the pretrained backbones at load time) and the
-processed data manifest are released through the project repository and the
-Data Availability statement. Place the downloaded checkpoint in the
-`checkpoints/` folder at the repository root and pass its path to the
-prediction script with `--checkpoint`.
+The trained checkpoint is published on the GitHub Releases page:
+https://github.com/crazyinter/VirophageFinder/releases/tag/v1.1
+
+- `best_model.pt` — checkpoint selected by validation F1:
+  https://github.com/crazyinter/VirophageFinder/releases/download/v1.1/best_model.pt
+- `latest_model.pt` — checkpoint from the final epoch:
+  https://github.com/crazyinter/VirophageFinder/releases/download/v1.1/latest_model.pt
+- `evaluation_bundle.zip` — per-sample predictions and evaluation metrics:
+  https://github.com/crazyinter/VirophageFinder/releases/download/v1.1/evaluation_bundle.zip
+
+The checkpoint stores the LoRA adapters and task layers; the frozen base
+weights are reconstructed from the pretrained ESM2-3B and DNABERT-S backbones
+at load time. Place the downloaded checkpoint in the `checkpoints/` folder at
+the repository root and pass its path to the prediction script with
+`--checkpoint checkpoints/best_model.pt`.
 
 ## (A) Inference with a trained checkpoint
 
