@@ -154,6 +154,9 @@ VirophageFinder/
 - A smoke test on the bundled example:
   `python scripts/download_data.py && python scripts/predict.py
   --input data/example/example_virophage_input.fna ...`
+- `reproduce/verify_masking_n.py` recovers the positive-contig count (N = 885) of the
+  controlled marker-masking experiment (Table 5) from the reported percentages and
+  the whole-test HMMER count; it uses only the Python standard library.
 
 ## Citation
 
