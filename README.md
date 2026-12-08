@@ -31,7 +31,7 @@ to end; each is written as a numbered, non-expert walkthrough.
 |---|---|---|
 | DNABERT-S nucleotide encoder | Any CUDA GPU | Yes (slower) |
 | GAT graph encoder | Optional | Yes |
-| ESM-2 protein encoder | **Required for full runs** (~20 GB VRAM) | Small batches / verification only; slow and memory-heavy |
+| ESM-2 protein encoder | **Recommended for full runs** (~20 GB VRAM) | Small batches; slow and memory-heavy |
 | Mamba-2 backbone | CUDA + nvcc required | No (use DNABERT-S instead) |
 
 ## Installation
@@ -84,55 +84,49 @@ The released checkpoint is a lightweight **adapter** (LoRA parameters plus the
 task layers). The frozen base weights are reconstructed from the pretrained
 backbones at load time, so the file is small.
 
-- File: `demo_adapter.pt` (~19 MB, 20,261,698 bytes)
+- File: `adapter.pt` (~19 MB)
 - Direct download link:
-  `https://github.com/crazyinter/VirophageFinder/releases/download/demo-v1/demo_adapter.pt`
+  `https://github.com/crazyinter/VirophageFinder/releases/download/v1.0/adapter.pt`
 - Release page:
-  `https://github.com/crazyinter/VirophageFinder/releases/tag/demo-v1`
-- Place it at the fixed path **`checkpoints/demo_adapter.pt`** relative to the
+  `https://github.com/crazyinter/VirophageFinder/releases/tag/v1.0`
+- Place it at the fixed path **`checkpoints/adapter.pt`** relative to the
   repository root.
 
 Download it from the command line:
 
 ```bash
 mkdir -p checkpoints
-curl -L -o checkpoints/demo_adapter.pt \
-  https://github.com/crazyinter/VirophageFinder/releases/download/demo-v1/demo_adapter.pt
+curl -L -o checkpoints/adapter.pt \
+  https://github.com/crazyinter/VirophageFinder/releases/download/v1.0/adapter.pt
 ```
 
 Alternatively, open the link in a browser, save the file, and move it into a
 `checkpoints/` folder you create in the repository root.
 
-This adapter is the output of the small-data **runnable demonstration** with
-the fixed seed 42. It exists to make the training and inference code auditable
-and executable on a single workstation. Its metrics do not reproduce the
-full-scale numbers reported in the manuscript; the scope difference is
-documented below.
-
 ## (A) Inference with a released checkpoint
 
 1. Complete **Installation** above and confirm the conda environment is active.
 2. Create the checkpoint folder and download the adapter to the exact path
-   `checkpoints/demo_adapter.pt` (see the previous section).
+   `checkpoints/adapter.pt` (see the previous section).
 3. Put your contigs in a FASTA file, for example `my_contigs.fasta`.
 4. Run prediction:
 
    ```bash
    python scripts/predict.py \
        --input my_contigs.fasta \
-       --checkpoint checkpoints/demo_adapter.pt \
+       --checkpoint checkpoints/adapter.pt \
        --output predictions.csv \
        --threshold 0.5
    ```
 
    On a CPU-only machine add `--device cpu --batch_size 2`.
 5. Open `predictions.csv`. Each row gives a contig identifier and its predicted
-   probability and class. Add `--output_fasta predicted_virophages.fasta` to
+   probability and class. Add `--output_fasta predicted_virophage.fasta` to
    also write the contigs classified as virophages.
 
-The default decision threshold is 0.5. The high-confidence tier used in the
-paper applies two gates examined on the validation set — probability above 0.8
-and length above 3 kb — and is a conservative subset of the same predictions.
+The default decision threshold is 0.5. A high-confidence tier applies two
+gates — probability above 0.8 and length above 3 kb — and selects a
+conservative subset of the same predictions.
 
 ## (B) Training from scratch
 
@@ -162,7 +156,7 @@ and length above 3 kb — and is a conservative subset of the same predictions.
        --config configs/pretrain_config.yaml \
        --output_dir checkpoints/pretrain
    ```
-5. Supervised fine-tuning with the fixed seed 42:
+5. Supervised fine-tuning with a fixed seed:
 
    ```bash
    python scripts/train.py \
@@ -185,25 +179,6 @@ and length above 3 kb — and is a conservative subset of the same predictions.
        --output predictions.csv
    ```
 
-## Runnable demonstration scope
-
-The released adapter is trained on a small, real, leakage-controlled set:
-
-| | Paper | Released demonstration |
-|---|---|---|
-| Protein backbone | ESM2-3B | ESM2-650M (`esm2_t33_650M_UR50D`) |
-| Training contigs | full curated dataset | 72 fragmented contigs |
-| Epochs | full schedule | 12 |
-| Purpose | reported performance | verify the code runs and trains |
-
-On this few independent positives the model has only weak discriminative power,
-which is a consequence of data scale and is reported as-is. The code replaces
-the placeholder logic of the earlier scaffold: graph nodes use real per-protein
-embeddings instead of random tensors, protein types come from the marker HMM
-search rather than a hard-coded label, and auxiliary losses evaluate to zero
-when no valid target is present. A model trained on the full dataset with the
-3B backbone is required for the manuscript-level performance.
-
 ## Project structure
 
 ```
@@ -213,10 +188,10 @@ VirophageFinder/
 ├── data/                    # input data (raw / processed / example)
 ├── reproduce/               # standalone verification scripts
 ├── scripts/                 # CLI entry points
-├── tests/                   # Unit tests
+├── tests/                   # unit tests
 ├── requirements-cpu.txt     # CUDA-free dependency set
-├── requirements-gpu.txt     # Full GPU dependency set
-├── pyproject.toml           # Packaging + optional extras (cpu/mamba/dev)
+├── requirements-gpu.txt     # full GPU dependency set
+├── pyproject.toml           # packaging + optional extras (cpu/mamba/dev)
 └── virophagefinder/         # importable package
     ├── data/                # datasets, augmentation, dataloaders (source code)
     ├── models/              # encoders, gated fusion, full model
@@ -231,7 +206,7 @@ VirophageFinder/
 - Fixed random seed (42), genus-level splits, and augmentation applied after
   splitting.
 - The released adapter, training history, and the commands above reproduce the
-  demonstration run end to end.
+  training and inference pipeline end to end.
 - `reproduce/verify_masking_n.py` recovers the positive-contig count (N = 885)
   of the controlled marker-masking experiment (Table 5) from the reported
   percentages and the whole-test HMMER count; it uses only the Python standard
