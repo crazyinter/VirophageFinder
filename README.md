@@ -1,6 +1,6 @@
 # VirophageFinder
 
-A multi-modal deep learning framework for accurate identification of virophages
+A multi-modal deep learning framework for screening virophage-like sequences
 (class **Virophaviricetes**) in metagenomic data.
 
 ## Overview
@@ -81,14 +81,11 @@ pip install -e ".[mamba]"
 ## Model weights
 
 The trained checkpoint is published on the GitHub Releases page:
-https://github.com/crazyinter/VirophageFinder/releases/tag/v1.1
+https://github.com/crazyinter/VirophageFinder/releases
 
-- `best_model.pt` — checkpoint selected by validation F1:
-  https://github.com/crazyinter/VirophageFinder/releases/download/v1.1/best_model.pt
-- `latest_model.pt` — checkpoint from the final epoch:
-  https://github.com/crazyinter/VirophageFinder/releases/download/v1.1/latest_model.pt
-- `evaluation_bundle.zip` — per-sample predictions and evaluation metrics:
-  https://github.com/crazyinter/VirophageFinder/releases/download/v1.1/evaluation_bundle.zip
+Each release lists the available checkpoint and evaluation files directly on
+that page; download the checkpoint from the release assets rather than from a
+hard-coded file path.
 
 The checkpoint stores the LoRA adapters and task layers; the frozen base
 weights are reconstructed from the pretrained ESM2-3B and DNABERT-S backbones
@@ -132,7 +129,7 @@ conservative subset of the same predictions.
 
    This creates `data/raw/`, `data/processed/`, and `data/example/`. Place your
    virophage and negative genome FASTAs under `data/raw/`.
-3. Build the processed, genus-level splits. Splitting happens before any
+3. Build the processed, genome-level splits. Splitting happens before any
    augmentation so fragments of one genome never cross a split:
 
    ```bash
@@ -196,7 +193,7 @@ VirophageFinder/
 
 ## Reproducibility
 
-- Fixed random seed (42), genus-level splits, and augmentation applied after
+- Fixed random seed (42), genome-level splits, and augmentation applied after
   splitting.
 - The checkpoint, training history, and the commands above reproduce the
   training and inference pipeline end to end.
@@ -207,8 +204,8 @@ VirophageFinder/
 
 ## Citation
 
-VirophageFinder: A Multi-Modal Deep Learning Framework for Accurate
-Identification of Virophages in Metagenomic Data. *Int. J. Mol. Sci.* (2026).
+VirophageFinder: A Multi-Modal Deep Learning Framework for Screening
+Virophage-like Sequences in Metagenomic Data. *Int. J. Mol. Sci.* (2026).
 
 ## License
 

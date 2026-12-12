@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+outputs/
+runs/
+
+# Data
+*.fasta
+*.fa
+*.fna
+*.faa
+*.fastq
+*.fq
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.npy
+*.memmap
+*.idx
+data/raw/
+data/processed/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

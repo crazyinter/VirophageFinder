@@ -97,11 +97,23 @@ class VirophageDataset(Dataset):
                     phylum = labels[record.id].get("phylum", -1)
                     negative_tier = labels[record.id].get("negative_tier", -1)
                 else:
-                    # Parse from header: >contig_id|label|phylum
+                    # Header formats:
+                    #   <acc>|<positive|L1..L4>|frag<j>|<pos|neg>
+                    #   legacy numeric: <id>|<label>|<phylum>|<tier>
                     parts = record.description.split("|")
-                    label = int(parts[1]) if len(parts) > 1 else 0
-                    phylum = int(parts[2]) if len(parts) > 2 else -1
-                    negative_tier = int(parts[3]) if len(parts) > 3 else -1
+                    label, phylum, negative_tier = 0, -1, -1
+                    if len(parts) > 1:
+                        src = parts[1]
+                        if src == "positive":
+                            label = 1
+                            negative_tier = -1
+                        elif src in ("L1", "L2", "L3", "L4"):
+                            label = 0
+                            negative_tier = int(src[1])
+                        else:
+                            label = int(src)
+                            phylum = int(parts[2]) if len(parts) > 2 else -1
+                            negative_tier = int(parts[3]) if len(parts) > 3 else -1
 
                 samples.append(
                     {

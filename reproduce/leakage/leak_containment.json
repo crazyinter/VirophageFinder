@@ -1,0 +1,2966 @@
+{
+  "positive": [
+    {
+      "genome": "OR738462.1",
+      "containment": 0.00030637254901960784,
+      "hit": 6,
+      "total": 19584,
+      "len": 19622
+    },
+    {
+      "genome": "OR738461.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 23176,
+      "len": 23292
+    },
+    {
+      "genome": "OR738460.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 24118,
+      "len": 24174
+    },
+    {
+      "genome": "OR738459.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 26146,
+      "len": 26188
+    },
+    {
+      "genome": "OR738458.1",
+      "containment": 0.00014289286607366126,
+      "hit": 4,
+      "total": 27993,
+      "len": 28068
+    },
+    {
+      "genome": "OR738456.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 24918,
+      "len": 24949
+    },
+    {
+      "genome": "OR738455.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 27881,
+      "len": 27926
+    },
+    {
+      "genome": "OR738454.1",
+      "containment": 6.825472663981981e-05,
+      "hit": 2,
+      "total": 29302,
+      "len": 29342
+    },
+    {
+      "genome": "OR738453.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 30260,
+      "len": 30701
+    },
+    {
+      "genome": "OR738452.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 32510,
+      "len": 32782
+    },
+    {
+      "genome": "OR738451.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 30106,
+      "len": 30194
+    },
+    {
+      "genome": "OR738449.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 22900,
+      "len": 29237
+    },
+    {
+      "genome": "OR738448.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 28553,
+      "len": 28599
+    },
+    {
+      "genome": "OR738446.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 25669,
+      "len": 25848
+    },
+    {
+      "genome": "OR738445.1",
+      "containment": 0.00023271147655431874,
+      "hit": 6,
+      "total": 25783,
+      "len": 25929
+    },
+    {
+      "genome": "OR738444.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 26638,
+      "len": 26677
+    },
+    {
+      "genome": "OY979772.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 19049,
+      "len": 19452
+    },
+    {
+      "genome": "OY515905.1",
+      "containment": 0.00041603827552134795,
+      "hit": 8,
+      "total": 19229,
+      "len": 19832
+    },
+    {
+      "genome": "OX560867.1",
+      "containment": 0.0003530005042864347,
+      "hit": 7,
+      "total": 19830,
+      "len": 20417
+    },
+    {
+      "genome": "OX560865.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 19259,
+      "len": 19755
+    },
+    {
+      "genome": "OX560864.1",
+      "containment": 0.0003604902667627974,
+      "hit": 7,
+      "total": 19418,
+      "len": 19992
+    },
+    {
+      "genome": "OX560369.1",
+      "containment": 0.00042689434364994664,
+      "hit": 8,
+      "total": 18740,
+      "len": 19377
+    },
+    {
+      "genome": "OX559518.1",
+      "containment": 0.0003614955587688494,
+      "hit": 7,
+      "total": 19364,
+      "len": 19961
+    },
+    {
+      "genome": "OX559517.1",
+      "containment": 0.0003736920777279522,
+      "hit": 7,
+      "total": 18732,
+      "len": 19354
+    },
+    {
+      "genome": "OX559228.1",
+      "containment": 0.0004170576582212491,
+      "hit": 8,
+      "total": 19182,
+      "len": 19758
+    },
+    {
+      "genome": "OX559051.1",
+      "containment": 0.00036273188931495494,
+      "hit": 7,
+      "total": 19298,
+      "len": 19928
+    },
+    {
+      "genome": "NC_028270.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 24719,
+      "len": 24837
+    },
+    {
+      "genome": "NC_028257.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 23087,
+      "len": 23193
+    },
+    {
+      "genome": "NC_015230.1",
+      "containment": 0.00042045514269196406,
+      "hit": 8,
+      "total": 19027,
+      "len": 19063
+    },
+    {
+      "genome": "MN940576.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 29906,
+      "len": 29961
+    },
+    {
+      "genome": "MN940575.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 26453,
+      "len": 26605
+    },
+    {
+      "genome": "MN940574.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 26560,
+      "len": 26593
+    },
+    {
+      "genome": "MN940573.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 28633,
+      "len": 28714
+    },
+    {
+      "genome": "MN940572.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 31418,
+      "len": 31512
+    },
+    {
+      "genome": "MN940571.1",
+      "containment": 6.4882400648824e-05,
+      "hit": 2,
+      "total": 30825,
+      "len": 30873
+    },
+    {
+      "genome": "MN940570.1",
+      "containment": 0.00025659941623632805,
+      "hit": 8,
+      "total": 31177,
+      "len": 31238
+    },
+    {
+      "genome": "LS999520.1",
+      "containment": 0.00010589294223540001,
+      "hit": 2,
+      "total": 18887,
+      "len": 18967
+    },
+    {
+      "genome": "MN151334.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 1692,
+      "len": 1722
+    },
+    {
+      "genome": "MH919297.1",
+      "containment": 0.0006915629322268327,
+      "hit": 15,
+      "total": 21690,
+      "len": 21763
+    },
+    {
+      "genome": "MH920636.1",
+      "containment": 0.0007083720724310444,
+      "hit": 16,
+      "total": 22587,
+      "len": 22879
+    },
+    {
+      "genome": "MH919296.1",
+      "containment": 0.0008045771500089397,
+      "hit": 18,
+      "total": 22372,
+      "len": 22761
+    },
+    {
+      "genome": "KU052222.1",
+      "containment": 0.0002020712301086133,
+      "hit": 8,
+      "total": 39590,
+      "len": 40196
+    },
+    {
+      "genome": "KT894027.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 28654,
+      "len": 28788
+    },
+    {
+      "genome": "HQ704801.1",
+      "containment": 0.00048547617121126303,
+      "hit": 12,
+      "total": 24718,
+      "len": 26421
+    },
+    {
+      "genome": "NC_139445.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 23158,
+      "len": 23379
+    },
+    {
+      "genome": "NC_105837.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 24701,
+      "len": 24744
+    },
+    {
+      "genome": "PX583304.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 18852,
+      "len": 18920
+    },
+    {
+      "genome": "PX583303.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 19297,
+      "len": 19341
+    },
+    {
+      "genome": "PX583302.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 19445,
+      "len": 19499
+    },
+    {
+      "genome": "PX583301.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 24571,
+      "len": 24603
+    },
+    {
+      "genome": "PX583300.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 24770,
+      "len": 24813
+    },
+    {
+      "genome": "PX583299.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 27366,
+      "len": 27449
+    },
+    {
+      "genome": "PX583298.1",
+      "containment": 6.372064867620352e-05,
+      "hit": 2,
+      "total": 31387,
+      "len": 31736
+    },
+    {
+      "genome": "PX583297.1",
+      "containment": 0.0003681207436039021,
+      "hit": 4,
+      "total": 10866,
+      "len": 10896
+    },
+    {
+      "genome": "PX975497.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 17934,
+      "len": 17964
+    },
+    {
+      "genome": "OQ836152.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 30382,
+      "len": 30731
+    },
+    {
+      "genome": "BK066919.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 29161,
+      "len": 29240
+    },
+    {
+      "genome": "BK066849.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 23930,
+      "len": 24113
+    },
+    {
+      "genome": "BK066796.1",
+      "containment": 0.00025828352151132755,
+      "hit": 7,
+      "total": 27102,
+      "len": 27134
+    },
+    {
+      "genome": "BK066754.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 17561,
+      "len": 17591
+    },
+    {
+      "genome": "BK066698.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 17967,
+      "len": 18341
+    },
+    {
+      "genome": "BK066661.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 8052,
+      "len": 8131
+    },
+    {
+      "genome": "BK066532.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 25070,
+      "len": 25100
+    },
+    {
+      "genome": "BK066525.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 15712,
+      "len": 15859
+    },
+    {
+      "genome": "BK066479.1",
+      "containment": 0.0003795066413662239,
+      "hit": 7,
+      "total": 18445,
+      "len": 18705
+    },
+    {
+      "genome": "BK066463.1",
+      "containment": 0.000506040862799671,
+      "hit": 8,
+      "total": 15809,
+      "len": 15865
+    },
+    {
+      "genome": "BK066429.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 19403,
+      "len": 19442
+    },
+    {
+      "genome": "BK066378.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 16229,
+      "len": 16259
+    },
+    {
+      "genome": "BK066303.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 91255,
+      "len": 92151
+    },
+    {
+      "genome": "EU606015.1",
+      "containment": 0.00010929558992294661,
+      "hit": 2,
+      "total": 18299,
+      "len": 18343
+    },
+    {
+      "genome": "OP080612.2",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 18061,
+      "len": 19141
+    },
+    {
+      "genome": "NC_021333.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 18366,
+      "len": 19527
+    },
+    {
+      "genome": "QB032377.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 35166,
+      "len": 35269
+    },
+    {
+      "genome": "QB169004.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 31096,
+      "len": 31224
+    },
+    {
+      "genome": "PZ744101.1",
+      "containment": 0.00022121796289858737,
+      "hit": 7,
+      "total": 31643,
+      "len": 35758
+    },
+    {
+      "genome": "PZ859371.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37505,
+      "len": 37535
+    },
+    {
+      "genome": "PZ859370.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37487,
+      "len": 37517
+    },
+    {
+      "genome": "PZ879612.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 36450,
+      "len": 36480
+    },
+    {
+      "genome": "PZ879611.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 36603,
+      "len": 36633
+    },
+    {
+      "genome": "QB134813.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 30105,
+      "len": 30246
+    },
+    {
+      "genome": "QB163365.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43578,
+      "len": 43654
+    },
+    {
+      "genome": "PZ787347.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43085,
+      "len": 43842
+    },
+    {
+      "genome": "PZ795375.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 21134,
+      "len": 22226
+    },
+    {
+      "genome": "QB084376.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 11271,
+      "len": 11301
+    },
+    {
+      "genome": "QB090077.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 15409,
+      "len": 15439
+    },
+    {
+      "genome": "QB089895.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 10643,
+      "len": 10673
+    },
+    {
+      "genome": "PZ617457.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 32477,
+      "len": 32524
+    },
+    {
+      "genome": "PZ721986.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 27623,
+      "len": 27685
+    },
+    {
+      "genome": "QX788221.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 35835,
+      "len": 35938
+    },
+    {
+      "genome": "QX788201.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37137,
+      "len": 37210
+    },
+    {
+      "genome": "QX788200.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37134,
+      "len": 37207
+    },
+    {
+      "genome": "QX788199.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37137,
+      "len": 37210
+    },
+    {
+      "genome": "QX788198.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37134,
+      "len": 37207
+    },
+    {
+      "genome": "QX788197.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 36982,
+      "len": 37060
+    },
+    {
+      "genome": "QX788196.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 36982,
+      "len": 37060
+    },
+    {
+      "genome": "QX788195.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37137,
+      "len": 37210
+    },
+    {
+      "genome": "QX788193.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 37122,
+      "len": 37195
+    },
+    {
+      "genome": "PZ056181.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 33939,
+      "len": 34155
+    },
+    {
+      "genome": "PZ562398.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43490,
+      "len": 43575
+    },
+    {
+      "genome": "PZ468141.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43387,
+      "len": 43513
+    },
+    {
+      "genome": "PZ516810.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43621,
+      "len": 43742
+    },
+    {
+      "genome": "PZ516809.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43630,
+      "len": 43721
+    },
+    {
+      "genome": "PZ516808.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43617,
+      "len": 43701
+    },
+    {
+      "genome": "PZ516807.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43622,
+      "len": 43712
+    },
+    {
+      "genome": "PZ516806.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43637,
+      "len": 43716
+    },
+    {
+      "genome": "PZ516805.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 45944,
+      "len": 46020
+    },
+    {
+      "genome": "PZ516804.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 44160,
+      "len": 44236
+    },
+    {
+      "genome": "LC945760.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 34630,
+      "len": 34759
+    },
+    {
+      "genome": "PZ683035.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 13106,
+      "len": 13136
+    },
+    {
+      "genome": "PZ683033.1",
+      "containment": 0.00070577856197618,
+      "hit": 24,
+      "total": 34005,
+      "len": 34124
+    },
+    {
+      "genome": "PZ683032.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 33943,
+      "len": 33998
+    },
+    {
+      "genome": "PZ683031.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 21150,
+      "len": 21180
+    }
+  ],
+  "L2_caudoviricetes": [
+    {
+      "genome": "PP034752.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 116993,
+      "len": 117048
+    },
+    {
+      "genome": "QB390379.1",
+      "containment": 4.2871535444041925e-05,
+      "hit": 2,
+      "total": 46651,
+      "len": 46729
+    },
+    {
+      "genome": "QB334761.1",
+      "containment": 8.439103429651634e-05,
+      "hit": 5,
+      "total": 59248,
+      "len": 59278
+    },
+    {
+      "genome": "QB263657.1",
+      "containment": 0.0010092757245157879,
+      "hit": 147,
+      "total": 145649,
+      "len": 145775
+    },
+    {
+      "genome": "QB281628.1",
+      "containment": 0.10745399030785176,
+      "hit": 3836,
+      "total": 35699,
+      "len": 35744
+    },
+    {
+      "genome": "QB184940.1",
+      "containment": 0.026317090046456458,
+      "hit": 1065,
+      "total": 40468,
+      "len": 40498
+    },
+    {
+      "genome": "PX582887.1",
+      "containment": 0.31963198133989895,
+      "hit": 12333,
+      "total": 38585,
+      "len": 38615
+    },
+    {
+      "genome": "PX505735.1",
+      "containment": 6.625149065853981e-05,
+      "hit": 3,
+      "total": 45282,
+      "len": 45421
+    },
+    {
+      "genome": "QB286746.1",
+      "containment": 0.6501734104046243,
+      "hit": 25308,
+      "total": 38925,
+      "len": 38955
+    },
+    {
+      "genome": "PQ564757.1",
+      "containment": 0.09956968250524337,
+      "hit": 11014,
+      "total": 110616,
+      "len": 110657
+    },
+    {
+      "genome": "PQ564756.1",
+      "containment": 0.0984089992381123,
+      "hit": 10979,
+      "total": 111565,
+      "len": 111595
+    },
+    {
+      "genome": "PX582888.1",
+      "containment": 0.2853115953070242,
+      "hit": 7490,
+      "total": 26252,
+      "len": 26282
+    },
+    {
+      "genome": "PQ469686.1",
+      "containment": 0.7758650933797991,
+      "hit": 132690,
+      "total": 171022,
+      "len": 171093
+    },
+    {
+      "genome": "PQ469685.1",
+      "containment": 0.48306894097660646,
+      "hit": 21042,
+      "total": 43559,
+      "len": 43655
+    },
+    {
+      "genome": "QB005391.1",
+      "containment": 0.7837056504599211,
+      "hit": 38766,
+      "total": 49465,
+      "len": 49516
+    },
+    {
+      "genome": "QB005390.1",
+      "containment": 0.769411380387513,
+      "hit": 37685,
+      "total": 48979,
+      "len": 49015
+    },
+    {
+      "genome": "QB005389.1",
+      "containment": 0.7360249731249483,
+      "hit": 35603,
+      "total": 48372,
+      "len": 48416
+    },
+    {
+      "genome": "QB005388.1",
+      "containment": 0.7898113665803109,
+      "hit": 39023,
+      "total": 49408,
+      "len": 49438
+    },
+    {
+      "genome": "QB005387.1",
+      "containment": 0.767993858958043,
+      "hit": 38018,
+      "total": 49503,
+      "len": 49533
+    },
+    {
+      "genome": "QB005386.1",
+      "containment": 0.7603969563992109,
+      "hit": 37775,
+      "total": 49678,
+      "len": 49710
+    },
+    {
+      "genome": "QB005385.1",
+      "containment": 0.6952806835422822,
+      "hit": 34828,
+      "total": 50092,
+      "len": 50130
+    },
+    {
+      "genome": "QB005384.1",
+      "containment": 0.7720187756233784,
+      "hit": 38980,
+      "total": 50491,
+      "len": 50521
+    },
+    {
+      "genome": "QB005383.1",
+      "containment": 0.9107192446542627,
+      "hit": 45913,
+      "total": 50414,
+      "len": 50444
+    },
+    {
+      "genome": "QB005382.1",
+      "containment": 0.7640698810881251,
+      "hit": 37525,
+      "total": 49112,
+      "len": 49162
+    },
+    {
+      "genome": "QB005381.1",
+      "containment": 0.7110195053287753,
+      "hit": 35359,
+      "total": 49730,
+      "len": 49760
+    },
+    {
+      "genome": "QB005380.1",
+      "containment": 0.8610576446075999,
+      "hit": 43393,
+      "total": 50395,
+      "len": 50425
+    },
+    {
+      "genome": "QB005379.1",
+      "containment": 0.7635433102722823,
+      "hit": 37745,
+      "total": 49434,
+      "len": 49469
+    },
+    {
+      "genome": "QB005378.1",
+      "containment": 0.6640467958510895,
+      "hit": 33035,
+      "total": 49748,
+      "len": 49778
+    },
+    {
+      "genome": "QB005377.1",
+      "containment": 0.7488831840876473,
+      "hit": 37048,
+      "total": 49471,
+      "len": 49510
+    },
+    {
+      "genome": "QB005376.1",
+      "containment": 0.6983414366373902,
+      "hit": 35621,
+      "total": 51008,
+      "len": 51038
+    },
+    {
+      "genome": "QB005375.1",
+      "containment": 0.7841961852861036,
+      "hit": 38853,
+      "total": 49545,
+      "len": 49684
+    },
+    {
+      "genome": "QB005374.1",
+      "containment": 0.7517903066271019,
+      "hit": 38003,
+      "total": 50550,
+      "len": 50580
+    },
+    {
+      "genome": "QB005373.1",
+      "containment": 0.6722237920316474,
+      "hit": 33306,
+      "total": 49546,
+      "len": 49578
+    },
+    {
+      "genome": "QB005372.1",
+      "containment": 0.8541682913514778,
+      "hit": 43812,
+      "total": 51292,
+      "len": 51322
+    },
+    {
+      "genome": "QB005371.1",
+      "containment": 0.8348373516284328,
+      "hit": 42833,
+      "total": 51307,
+      "len": 51337
+    },
+    {
+      "genome": "QB005370.1",
+      "containment": 0.7881190873678353,
+      "hit": 39655,
+      "total": 50316,
+      "len": 50348
+    },
+    {
+      "genome": "QB005369.1",
+      "containment": 0.7549220797691855,
+      "hit": 37155,
+      "total": 49217,
+      "len": 49263
+    },
+    {
+      "genome": "QB005368.1",
+      "containment": 0.78658932338147,
+      "hit": 38782,
+      "total": 49304,
+      "len": 49350
+    },
+    {
+      "genome": "QB005367.1",
+      "containment": 0.733211257513634,
+      "hit": 36838,
+      "total": 50242,
+      "len": 50274
+    },
+    {
+      "genome": "QB005366.1",
+      "containment": 0.7875730006753804,
+      "hit": 39648,
+      "total": 50342,
+      "len": 50372
+    },
+    {
+      "genome": "QB005365.1",
+      "containment": 0.8073092385704762,
+      "hit": 39961,
+      "total": 49499,
+      "len": 49544
+    },
+    {
+      "genome": "QB005184.1",
+      "containment": 0.3806073414345737,
+      "hit": 15128,
+      "total": 39747,
+      "len": 39777
+    },
+    {
+      "genome": "QB005183.1",
+      "containment": 0.3798274083578635,
+      "hit": 15097,
+      "total": 39747,
+      "len": 39777
+    },
+    {
+      "genome": "QB005182.1",
+      "containment": 0.3806073414345737,
+      "hit": 15128,
+      "total": 39747,
+      "len": 39777
+    },
+    {
+      "genome": "QB005181.1",
+      "containment": 0.3808447023944122,
+      "hit": 15158,
+      "total": 39801,
+      "len": 39881
+    },
+    {
+      "genome": "QB005178.1",
+      "containment": 0.38168341708542713,
+      "hit": 15191,
+      "total": 39800,
+      "len": 39880
+    },
+    {
+      "genome": "PV821423.1",
+      "containment": 0.003759082539367221,
+      "hit": 492,
+      "total": 130883,
+      "len": 131314
+    },
+    {
+      "genome": "PP871674.1",
+      "containment": 0.5641324935030613,
+      "hit": 25615,
+      "total": 45406,
+      "len": 45566
+    },
+    {
+      "genome": "OR544901.1",
+      "containment": 2.2716430794393584e-05,
+      "hit": 1,
+      "total": 44021,
+      "len": 44051
+    },
+    {
+      "genome": "PX400618.1",
+      "containment": 0.00019923720612512096,
+      "hit": 7,
+      "total": 35134,
+      "len": 35164
+    },
+    {
+      "genome": "PX411100.1",
+      "containment": 0.011303362507038534,
+      "hit": 1626,
+      "total": 143851,
+      "len": 143881
+    },
+    {
+      "genome": "PX411099.1",
+      "containment": 0.03473247891752823,
+      "hit": 1458,
+      "total": 41978,
+      "len": 42055
+    },
+    {
+      "genome": "PX411098.1",
+      "containment": 0.6768054744984952,
+      "hit": 59144,
+      "total": 87387,
+      "len": 87534
+    },
+    {
+      "genome": "PQ655446.3",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 54606,
+      "len": 54662
+    },
+    {
+      "genome": "OR428172.2",
+      "containment": 0.18985256568651676,
+      "hit": 11525,
+      "total": 60705,
+      "len": 60735
+    },
+    {
+      "genome": "PX277138.1",
+      "containment": 2.1366608264604075e-05,
+      "hit": 2,
+      "total": 93604,
+      "len": 94799
+    },
+    {
+      "genome": "PX277137.1",
+      "containment": 0.1869216719247664,
+      "hit": 12383,
+      "total": 66247,
+      "len": 66285
+    },
+    {
+      "genome": "PX277136.1",
+      "containment": 4.415400918403391e-05,
+      "hit": 2,
+      "total": 45296,
+      "len": 45665
+    },
+    {
+      "genome": "PX872939.1",
+      "containment": 0.38565298938876186,
+      "hit": 15010,
+      "total": 38921,
+      "len": 39048
+    },
+    {
+      "genome": "PX872938.1",
+      "containment": 0.38370456030971895,
+      "hit": 15263,
+      "total": 39778,
+      "len": 39905
+    },
+    {
+      "genome": "PX411236.1",
+      "containment": 0.07484500112954642,
+      "hit": 11927,
+      "total": 159356,
+      "len": 159386
+    },
+    {
+      "genome": "PV699429.1",
+      "containment": 0.00014023278642546626,
+      "hit": 13,
+      "total": 92703,
+      "len": 92737
+    },
+    {
+      "genome": "PV699428.1",
+      "containment": 0.5423097793319667,
+      "hit": 35979,
+      "total": 66344,
+      "len": 66374
+    },
+    {
+      "genome": "PV699427.1",
+      "containment": 0.6818909889707565,
+      "hit": 44700,
+      "total": 65553,
+      "len": 65644
+    },
+    {
+      "genome": "PV699426.1",
+      "containment": 0.5663491393603232,
+      "hit": 37575,
+      "total": 66346,
+      "len": 66458
+    },
+    {
+      "genome": "PV699425.1",
+      "containment": 0.6198037303425576,
+      "hit": 40674,
+      "total": 65624,
+      "len": 65668
+    },
+    {
+      "genome": "PV699424.1",
+      "containment": 0.608777114306605,
+      "hit": 39965,
+      "total": 65648,
+      "len": 65774
+    },
+    {
+      "genome": "PV699423.1",
+      "containment": 0.5383758393303424,
+      "hit": 35760,
+      "total": 66422,
+      "len": 66452
+    },
+    {
+      "genome": "PV699422.1",
+      "containment": 0.5384661708470085,
+      "hit": 35766,
+      "total": 66422,
+      "len": 66452
+    },
+    {
+      "genome": "PV699421.1",
+      "containment": 0.6139085444723427,
+      "hit": 40343,
+      "total": 65715,
+      "len": 65841
+    },
+    {
+      "genome": "PV699420.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 61520,
+      "len": 61550
+    },
+    {
+      "genome": "PV699419.1",
+      "containment": 6.508086297224302e-05,
+      "hit": 4,
+      "total": 61462,
+      "len": 61492
+    },
+    {
+      "genome": "PV699418.1",
+      "containment": 0.487433622978518,
+      "hit": 32311,
+      "total": 66288,
+      "len": 66380
+    },
+    {
+      "genome": "PV699417.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 57437,
+      "len": 57489
+    },
+    {
+      "genome": "PV699416.1",
+      "containment": 0.7594277295991981,
+      "hit": 50003,
+      "total": 65843,
+      "len": 65948
+    },
+    {
+      "genome": "PV699415.1",
+      "containment": 0.5425826437005222,
+      "hit": 36257,
+      "total": 66823,
+      "len": 66853
+    },
+    {
+      "genome": "PV699414.1",
+      "containment": 0.6297205035203755,
+      "hit": 41321,
+      "total": 65618,
+      "len": 65662
+    },
+    {
+      "genome": "PV699413.1",
+      "containment": 0.4643377222255931,
+      "hit": 30611,
+      "total": 65924,
+      "len": 66028
+    },
+    {
+      "genome": "OZ562183.2",
+      "containment": 0.115370407206388,
+      "hit": 8120,
+      "total": 70382,
+      "len": 70412
+    },
+    {
+      "genome": "PX290438.1",
+      "containment": 4.402280381237481e-05,
+      "hit": 2,
+      "total": 45431,
+      "len": 45523
+    },
+    {
+      "genome": "PX290436.1",
+      "containment": 5.542545968490626e-05,
+      "hit": 4,
+      "total": 72169,
+      "len": 72199
+    },
+    {
+      "genome": "PX290437.1",
+      "containment": 0.00018012525633209555,
+      "hit": 13,
+      "total": 72172,
+      "len": 72265
+    },
+    {
+      "genome": "PV854855.1",
+      "containment": 6.668593149131971e-05,
+      "hit": 3,
+      "total": 44987,
+      "len": 48380
+    },
+    {
+      "genome": "PV854854.1",
+      "containment": 8.103488920320603e-05,
+      "hit": 22,
+      "total": 271488,
+      "len": 271592
+    },
+    {
+      "genome": "PV854853.1",
+      "containment": 7.852319289579258e-05,
+      "hit": 22,
+      "total": 280172,
+      "len": 280335
+    },
+    {
+      "genome": "PV854852.1",
+      "containment": 0.005736981465136805,
+      "hit": 208,
+      "total": 36256,
+      "len": 37867
+    },
+    {
+      "genome": "PV854851.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 42559,
+      "len": 42636
+    },
+    {
+      "genome": "PV854850.1",
+      "containment": 0.00019431490117699312,
+      "hit": 14,
+      "total": 72048,
+      "len": 72125
+    },
+    {
+      "genome": "PV854849.1",
+      "containment": 2.1727322107550245e-05,
+      "hit": 2,
+      "total": 92050,
+      "len": 92142
+    },
+    {
+      "genome": "PQ997953.1",
+      "containment": 0.5451953831177861,
+      "hit": 23523,
+      "total": 43146,
+      "len": 43176
+    },
+    {
+      "genome": "PQ997952.1",
+      "containment": 0.4851308633837211,
+      "hit": 32382,
+      "total": 66749,
+      "len": 67450
+    },
+    {
+      "genome": "PQ997951.1",
+      "containment": 0.5451428571428572,
+      "hit": 24327,
+      "total": 44625,
+      "len": 44702
+    },
+    {
+      "genome": "PQ997950.1",
+      "containment": 0.5434904917294925,
+      "hit": 24150,
+      "total": 44435,
+      "len": 44512
+    },
+    {
+      "genome": "PQ997949.1",
+      "containment": 0.4957684233786322,
+      "hit": 22436,
+      "total": 45255,
+      "len": 45335
+    },
+    {
+      "genome": "PQ997948.1",
+      "containment": 0.5732308519697038,
+      "hit": 25581,
+      "total": 44626,
+      "len": 44703
+    },
+    {
+      "genome": "PQ997947.1",
+      "containment": 0.4776139261558931,
+      "hit": 21538,
+      "total": 45095,
+      "len": 45205
+    },
+    {
+      "genome": "PQ997946.1",
+      "containment": 0.5449036909263805,
+      "hit": 24640,
+      "total": 45219,
+      "len": 46430
+    },
+    {
+      "genome": "PV146553.1",
+      "containment": 0.11266788766788767,
+      "hit": 3691,
+      "total": 32760,
+      "len": 32968
+    },
+    {
+      "genome": "QB031383.1",
+      "containment": 0.6226460245817186,
+      "hit": 93669,
+      "total": 150437,
+      "len": 150489
+    },
+    {
+      "genome": "QB031382.1",
+      "containment": 0.5329266351149899,
+      "hit": 73643,
+      "total": 138186,
+      "len": 138228
+    },
+    {
+      "genome": "QB031381.1",
+      "containment": 0.5981590939854713,
+      "hit": 26514,
+      "total": 44326,
+      "len": 44356
+    },
+    {
+      "genome": "QB031380.1",
+      "containment": 0.5013160283172989,
+      "hit": 22094,
+      "total": 44072,
+      "len": 44130
+    },
+    {
+      "genome": "QB031379.1",
+      "containment": 0.010313348137182335,
+      "hit": 418,
+      "total": 40530,
+      "len": 40560
+    },
+    {
+      "genome": "PZ293387.1",
+      "containment": 0.7912819674810033,
+      "hit": 38738,
+      "total": 48956,
+      "len": 48986
+    },
+    {
+      "genome": "PZ293386.1",
+      "containment": 0.7170762770205149,
+      "hit": 124995,
+      "total": 174312,
+      "len": 174399
+    },
+    {
+      "genome": "PZ293385.1",
+      "containment": 0.911362120131588,
+      "hit": 158464,
+      "total": 173876,
+      "len": 173964
+    },
+    {
+      "genome": "PZ293384.1",
+      "containment": 0.8092265846314651,
+      "hit": 136260,
+      "total": 168383,
+      "len": 168463
+    },
+    {
+      "genome": "PZ293383.1",
+      "containment": 0.7362358020457159,
+      "hit": 36493,
+      "total": 49567,
+      "len": 49646
+    },
+    {
+      "genome": "PZ293382.1",
+      "containment": 0.7551165967529406,
+      "hit": 124928,
+      "total": 165442,
+      "len": 165528
+    },
+    {
+      "genome": "PZ293381.1",
+      "containment": 0.7905399885630259,
+      "hit": 38708,
+      "total": 48964,
+      "len": 49046
+    },
+    {
+      "genome": "PZ293380.1",
+      "containment": 0.7913180451281632,
+      "hit": 38682,
+      "total": 48883,
+      "len": 48920
+    },
+    {
+      "genome": "PZ293379.1",
+      "containment": 0.013352888009686386,
+      "hit": 2349,
+      "total": 175917,
+      "len": 175994
+    },
+    {
+      "genome": "PZ293378.1",
+      "containment": 0.8009320905459387,
+      "hit": 140751,
+      "total": 175734,
+      "len": 175787
+    },
+    {
+      "genome": "PZ293377.1",
+      "containment": 0.8450372920252438,
+      "hit": 44187,
+      "total": 52290,
+      "len": 52372
+    },
+    {
+      "genome": "PZ293376.1",
+      "containment": 0.8091063703500782,
+      "hit": 141770,
+      "total": 175218,
+      "len": 175326
+    },
+    {
+      "genome": "MH752385.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 43703,
+      "len": 43733
+    },
+    {
+      "genome": "QB010097.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 53917,
+      "len": 53947
+    },
+    {
+      "genome": "QB010096.1",
+      "containment": 0.7388756737225618,
+      "hit": 122694,
+      "total": 166055,
+      "len": 166119
+    },
+    {
+      "genome": "PX390146.1",
+      "containment": 0.005739981483930697,
+      "hit": 217,
+      "total": 37805,
+      "len": 37835
+    },
+    {
+      "genome": "PZ428103.1",
+      "containment": 0.35006622172591995,
+      "hit": 13480,
+      "total": 38507,
+      "len": 38941
+    },
+    {
+      "genome": "PZ452615.1",
+      "containment": 0.8575526506899056,
+      "hit": 141702,
+      "total": 165240,
+      "len": 165300
+    },
+    {
+      "genome": "PZ452614.1",
+      "containment": 0.8271367849644082,
+      "hit": 32303,
+      "total": 39054,
+      "len": 39092
+    },
+    {
+      "genome": "PZ452613.1",
+      "containment": 0.7681983935791226,
+      "hit": 127872,
+      "total": 166457,
+      "len": 166541
+    },
+    {
+      "genome": "PZ452612.1",
+      "containment": 0.7657139291063405,
+      "hit": 122698,
+      "total": 160240,
+      "len": 160272
+    },
+    {
+      "genome": "PZ452611.1",
+      "containment": 0.6959728477253443,
+      "hit": 95967,
+      "total": 137889,
+      "len": 137937
+    },
+    {
+      "genome": "PZ452610.1",
+      "containment": 0.7616564617568282,
+      "hit": 128250,
+      "total": 168383,
+      "len": 168445
+    },
+    {
+      "genome": "PZ452608.1",
+      "containment": 0.8678015663428954,
+      "hit": 76567,
+      "total": 88231,
+      "len": 88486
+    },
+    {
+      "genome": "PZ452607.1",
+      "containment": 0.19138932802266614,
+      "hit": 9322,
+      "total": 48707,
+      "len": 48737
+    },
+    {
+      "genome": "PZ452606.1",
+      "containment": 0.8367399462523267,
+      "hit": 139800,
+      "total": 167077,
+      "len": 167133
+    },
+    {
+      "genome": "PZ452605.1",
+      "containment": 0.6914445450608292,
+      "hit": 35124,
+      "total": 50798,
+      "len": 50828
+    },
+    {
+      "genome": "PZ452604.1",
+      "containment": 0.7057868020304569,
+      "hit": 118184,
+      "total": 167450,
+      "len": 167536
+    },
+    {
+      "genome": "PZ452603.1",
+      "containment": 0.7556179942141936,
+      "hit": 127203,
+      "total": 168343,
+      "len": 168400
+    },
+    {
+      "genome": "PZ452602.1",
+      "containment": 0.8045631347691421,
+      "hit": 134037,
+      "total": 166596,
+      "len": 166643
+    },
+    {
+      "genome": "PZ452601.1",
+      "containment": 0.7559657116379643,
+      "hit": 127257,
+      "total": 168337,
+      "len": 168394
+    },
+    {
+      "genome": "PZ452600.1",
+      "containment": 0.7348557928930013,
+      "hit": 37327,
+      "total": 50795,
+      "len": 50825
+    },
+    {
+      "genome": "PZ452599.1",
+      "containment": 0.7437198680537934,
+      "hit": 38103,
+      "total": 51233,
+      "len": 51263
+    },
+    {
+      "genome": "PZ452598.1",
+      "containment": 0.7626764598956183,
+      "hit": 123774,
+      "total": 162289,
+      "len": 162385
+    },
+    {
+      "genome": "PZ452597.1",
+      "containment": 0.8034247289727654,
+      "hit": 130951,
+      "total": 162991,
+      "len": 163036
+    },
+    {
+      "genome": "PZ452596.1",
+      "containment": 0.8036149235233847,
+      "hit": 130982,
+      "total": 162991,
+      "len": 163036
+    },
+    {
+      "genome": "PZ452595.1",
+      "containment": 0.8522250867386276,
+      "hit": 141483,
+      "total": 166016,
+      "len": 166088
+    },
+    {
+      "genome": "PZ452594.1",
+      "containment": 0.8166368085029637,
+      "hit": 135841,
+      "total": 166342,
+      "len": 166408
+    },
+    {
+      "genome": "PZ452593.1",
+      "containment": 0.8290629309719098,
+      "hit": 137064,
+      "total": 165324,
+      "len": 165429
+    },
+    {
+      "genome": "PZ452592.1",
+      "containment": 0.7593563092988369,
+      "hit": 38977,
+      "total": 51329,
+      "len": 51359
+    },
+    {
+      "genome": "PZ452591.1",
+      "containment": 0.8380388594560652,
+      "hit": 137461,
+      "total": 164027,
+      "len": 164108
+    },
+    {
+      "genome": "PZ452590.1",
+      "containment": 0.7870516837983652,
+      "hit": 130856,
+      "total": 166261,
+      "len": 166389
+    },
+    {
+      "genome": "PZ452589.1",
+      "containment": 0.8821339066193151,
+      "hit": 148539,
+      "total": 168386,
+      "len": 168434
+    },
+    {
+      "genome": "PZ452588.1",
+      "containment": 0.8131958688473314,
+      "hit": 135193,
+      "total": 166249,
+      "len": 166335
+    },
+    {
+      "genome": "PZ452587.1",
+      "containment": 0.8411736451668377,
+      "hit": 141853,
+      "total": 168637,
+      "len": 168683
+    },
+    {
+      "genome": "PZ452586.1",
+      "containment": 0.8304000571765505,
+      "hit": 139425,
+      "total": 167901,
+      "len": 167975
+    },
+    {
+      "genome": "PZ452585.1",
+      "containment": 0.815932896448764,
+      "hit": 136087,
+      "total": 166787,
+      "len": 166860
+    },
+    {
+      "genome": "PZ452584.1",
+      "containment": 0.78737647433854,
+      "hit": 130910,
+      "total": 166261,
+      "len": 166389
+    },
+    {
+      "genome": "PZ452583.1",
+      "containment": 0.8258143574368858,
+      "hit": 138826,
+      "total": 168108,
+      "len": 168184
+    },
+    {
+      "genome": "PZ452582.1",
+      "containment": 0.8358437383663556,
+      "hit": 141449,
+      "total": 169229,
+      "len": 169275
+    },
+    {
+      "genome": "PZ452581.1",
+      "containment": 0.8158958185938868,
+      "hit": 136080,
+      "total": 166786,
+      "len": 166859
+    },
+    {
+      "genome": "PZ452580.1",
+      "containment": 0.810456054221056,
+      "hit": 134047,
+      "total": 165397,
+      "len": 165475
+    },
+    {
+      "genome": "PZ452579.1",
+      "containment": 0.723289736042537,
+      "hit": 121883,
+      "total": 168512,
+      "len": 168584
+    },
+    {
+      "genome": "PZ452578.1",
+      "containment": 0.8067108231169189,
+      "hit": 134828,
+      "total": 167133,
+      "len": 167220
+    },
+    {
+      "genome": "PZ445554.1",
+      "containment": 0.869075879868035,
+      "hit": 142777,
+      "total": 164286,
+      "len": 164424
+    },
+    {
+      "genome": "PZ445528.1",
+      "containment": 0.7845943329708283,
+      "hit": 131305,
+      "total": 167354,
+      "len": 167443
+    },
+    {
+      "genome": "PZ445527.1",
+      "containment": 0.35874125874125873,
+      "hit": 37962,
+      "total": 105820,
+      "len": 105864
+    },
+    {
+      "genome": "PZ445525.1",
+      "containment": 0.3111351741562895,
+      "hit": 13792,
+      "total": 44328,
+      "len": 44362
+    },
+    {
+      "genome": "PZ445524.1",
+      "containment": 0.784562342776221,
+      "hit": 131302,
+      "total": 167357,
+      "len": 167443
+    },
+    {
+      "genome": "PZ445522.1",
+      "containment": 0.796448737609655,
+      "hit": 135550,
+      "total": 170193,
+      "len": 170237
+    },
+    {
+      "genome": "PZ445521.1",
+      "containment": 0.850152630633866,
+      "hit": 142035,
+      "total": 167070,
+      "len": 167122
+    },
+    {
+      "genome": "PZ445520.1",
+      "containment": 0.48156939084503037,
+      "hit": 84605,
+      "total": 175686,
+      "len": 175743
+    },
+    {
+      "genome": "PZ445519.1",
+      "containment": 0.9022059304837338,
+      "hit": 151613,
+      "total": 168047,
+      "len": 168122
+    },
+    {
+      "genome": "PZ445518.1",
+      "containment": 0.6772575577197056,
+      "hit": 34702,
+      "total": 51239,
+      "len": 51269
+    },
+    {
+      "genome": "PZ445517.1",
+      "containment": 0.8003943567430208,
+      "hit": 133549,
+      "total": 166854,
+      "len": 166954
+    },
+    {
+      "genome": "PZ445516.1",
+      "containment": 0.5764060729662361,
+      "hit": 63592,
+      "total": 110325,
+      "len": 110394
+    },
+    {
+      "genome": "PZ445515.1",
+      "containment": 0.43522666519182196,
+      "hit": 47216,
+      "total": 108486,
+      "len": 108546
+    },
+    {
+      "genome": "PZ445514.1",
+      "containment": 0.767357927245252,
+      "hit": 104607,
+      "total": 136321,
+      "len": 136385
+    },
+    {
+      "genome": "PZ445513.1",
+      "containment": 0.7703978345426836,
+      "hit": 101607,
+      "total": 131889,
+      "len": 131919
+    },
+    {
+      "genome": "PZ445512.1",
+      "containment": 0.6336223764701036,
+      "hit": 30763,
+      "total": 48551,
+      "len": 48646
+    },
+    {
+      "genome": "PZ445511.1",
+      "containment": 0.08653811530013324,
+      "hit": 9613,
+      "total": 111084,
+      "len": 111143
+    },
+    {
+      "genome": "PZ445510.1",
+      "containment": 0.3681667710476872,
+      "hit": 16460,
+      "total": 44708,
+      "len": 44740
+    },
+    {
+      "genome": "PZ445509.1",
+      "containment": 0.49758757703535517,
+      "hit": 49090,
+      "total": 98656,
+      "len": 98745
+    },
+    {
+      "genome": "PZ445508.1",
+      "containment": 0.7173420785507926,
+      "hit": 36748,
+      "total": 51228,
+      "len": 51258
+    },
+    {
+      "genome": "PZ445507.1",
+      "containment": 2.1033148241628808e-05,
+      "hit": 1,
+      "total": 47544,
+      "len": 47574
+    },
+    {
+      "genome": "PZ445506.1",
+      "containment": 0.10492455257924904,
+      "hit": 5382,
+      "total": 51294,
+      "len": 51324
+    },
+    {
+      "genome": "PZ445505.1",
+      "containment": 0.5345749889830094,
+      "hit": 87341,
+      "total": 163384,
+      "len": 163470
+    },
+    {
+      "genome": "PZ445504.1",
+      "containment": 0.27586206896551724,
+      "hit": 14104,
+      "total": 51127,
+      "len": 51209
+    },
+    {
+      "genome": "PZ445503.1",
+      "containment": 0.8160562821574827,
+      "hit": 69945,
+      "total": 85711,
+      "len": 85930
+    },
+    {
+      "genome": "PZ445502.1",
+      "containment": 0.7489253959842195,
+      "hit": 38157,
+      "total": 50949,
+      "len": 50979
+    },
+    {
+      "genome": "PZ445501.1",
+      "containment": 0.11334292641580099,
+      "hit": 5750,
+      "total": 50731,
+      "len": 50761
+    },
+    {
+      "genome": "PZ445500.1",
+      "containment": 0.6985685071574642,
+      "hit": 35868,
+      "total": 51345,
+      "len": 51375
+    },
+    {
+      "genome": "PZ445499.1",
+      "containment": 0.7815013404825737,
+      "hit": 39644,
+      "total": 50728,
+      "len": 50759
+    },
+    {
+      "genome": "PZ445498.1",
+      "containment": 0.08946637571910335,
+      "hit": 9922,
+      "total": 110902,
+      "len": 110979
+    },
+    {
+      "genome": "PZ445497.1",
+      "containment": 0.5242545969573392,
+      "hit": 85875,
+      "total": 163804,
+      "len": 164032
+    },
+    {
+      "genome": "PZ445496.1",
+      "containment": 0.10063176083082849,
+      "hit": 11182,
+      "total": 111118,
+      "len": 111148
+    },
+    {
+      "genome": "PZ445495.1",
+      "containment": 0.7264224778899585,
+      "hit": 37126,
+      "total": 51108,
+      "len": 51138
+    },
+    {
+      "genome": "PZ445494.1",
+      "containment": 0.08678536279860427,
+      "hit": 9700,
+      "total": 111770,
+      "len": 111835
+    },
+    {
+      "genome": "PZ445493.1",
+      "containment": 0.00015077108641337123,
+      "hit": 7,
+      "total": 46428,
+      "len": 46458
+    },
+    {
+      "genome": "PZ445492.1",
+      "containment": 0.47200094680589566,
+      "hit": 51846,
+      "total": 109843,
+      "len": 109873
+    },
+    {
+      "genome": "PZ445491.1",
+      "containment": 0.8882523903795122,
+      "hit": 147616,
+      "total": 166187,
+      "len": 166273
+    },
+    {
+      "genome": "PZ445490.1",
+      "containment": 0.7816811243939983,
+      "hit": 108674,
+      "total": 139026,
+      "len": 139075
+    },
+    {
+      "genome": "PZ445489.1",
+      "containment": 0.4987482794616216,
+      "hit": 53990,
+      "total": 108251,
+      "len": 108308
+    },
+    {
+      "genome": "PZ445488.1",
+      "containment": 0.7115420813627915,
+      "hit": 120965,
+      "total": 170004,
+      "len": 170067
+    },
+    {
+      "genome": "PZ445487.1",
+      "containment": 0.010326321947249282,
+      "hit": 1624,
+      "total": 157268,
+      "len": 157304
+    },
+    {
+      "genome": "PZ445486.1",
+      "containment": 0.05970003658090477,
+      "hit": 2448,
+      "total": 41005,
+      "len": 41035
+    },
+    {
+      "genome": "PZ445485.1",
+      "containment": 0.15987146851395903,
+      "hit": 11493,
+      "total": 71889,
+      "len": 71919
+    },
+    {
+      "genome": "PZ445484.1",
+      "containment": 0.25024342745861733,
+      "hit": 17219,
+      "total": 68809,
+      "len": 68941
+    },
+    {
+      "genome": "PZ445473.1",
+      "containment": 0.24411217162613397,
+      "hit": 16522,
+      "total": 67682,
+      "len": 67722
+    },
+    {
+      "genome": "PZ445472.1",
+      "containment": 0.3635294877591887,
+      "hit": 28139,
+      "total": 77405,
+      "len": 77553
+    },
+    {
+      "genome": "PZ445471.1",
+      "containment": 0.39044753156251416,
+      "hit": 17257,
+      "total": 44198,
+      "len": 44272
+    },
+    {
+      "genome": "PZ445470.1",
+      "containment": 0.1934915465941027,
+      "hit": 8675,
+      "total": 44834,
+      "len": 44876
+    },
+    {
+      "genome": "PZ445469.1",
+      "containment": 0.573202569475456,
+      "hit": 33373,
+      "total": 58222,
+      "len": 58388
+    },
+    {
+      "genome": "PZ445468.1",
+      "containment": 0.34622738638035006,
+      "hit": 16478,
+      "total": 47593,
+      "len": 47623
+    },
+    {
+      "genome": "PZ445467.1",
+      "containment": 0.40190529081316617,
+      "hit": 18816,
+      "total": 46817,
+      "len": 46874
+    },
+    {
+      "genome": "PZ445466.1",
+      "containment": 0.43275646820784364,
+      "hit": 20105,
+      "total": 46458,
+      "len": 46496
+    },
+    {
+      "genome": "PZ445465.1",
+      "containment": 0.37996391853413614,
+      "hit": 17481,
+      "total": 46007,
+      "len": 46037
+    },
+    {
+      "genome": "PZ445464.1",
+      "containment": 0.605149039119916,
+      "hit": 26514,
+      "total": 43814,
+      "len": 43846
+    },
+    {
+      "genome": "PZ445463.1",
+      "containment": 0.580497549418132,
+      "hit": 24991,
+      "total": 43051,
+      "len": 43096
+    },
+    {
+      "genome": "PZ445462.1",
+      "containment": 0.5774197964678501,
+      "hit": 25306,
+      "total": 43826,
+      "len": 43856
+    },
+    {
+      "genome": "PZ445461.1",
+      "containment": 0.6142373501692744,
+      "hit": 26852,
+      "total": 43716,
+      "len": 43746
+    },
+    {
+      "genome": "PZ445460.1",
+      "containment": 0.6000937207122774,
+      "hit": 25612,
+      "total": 42680,
+      "len": 42712
+    },
+    {
+      "genome": "PZ445459.1",
+      "containment": 0.6022482825619319,
+      "hit": 26037,
+      "total": 43233,
+      "len": 43265
+    },
+    {
+      "genome": "PZ445458.1",
+      "containment": 0.0052527534594747245,
+      "hit": 372,
+      "total": 70820,
+      "len": 70850
+    },
+    {
+      "genome": "PZ445457.1",
+      "containment": 0.011274758760792281,
+      "hit": 444,
+      "total": 39380,
+      "len": 39466
+    },
+    {
+      "genome": "PZ445456.1",
+      "containment": 0.011276568664884816,
+      "hit": 443,
+      "total": 39285,
+      "len": 39315
+    },
+    {
+      "genome": "PZ445455.1",
+      "containment": 0.34207655817965044,
+      "hit": 13485,
+      "total": 39421,
+      "len": 39451
+    },
+    {
+      "genome": "PZ445454.1",
+      "containment": 0.7524973530359527,
+      "hit": 65386,
+      "total": 86892,
+      "len": 87100
+    },
+    {
+      "genome": "PZ445453.1",
+      "containment": 0.6339015596292255,
+      "hit": 91775,
+      "total": 144778,
+      "len": 144830
+    },
+    {
+      "genome": "PZ445452.1",
+      "containment": 0.759594072033118,
+      "hit": 111377,
+      "total": 146627,
+      "len": 146666
+    },
+    {
+      "genome": "PZ445451.1",
+      "containment": 0.716272203121571,
+      "hit": 107708,
+      "total": 150373,
+      "len": 150425
+    },
+    {
+      "genome": "PZ445450.1",
+      "containment": 0.7352679420378048,
+      "hit": 96662,
+      "total": 131465,
+      "len": 131526
+    },
+    {
+      "genome": "PZ445449.1",
+      "containment": 0.7278718709356871,
+      "hit": 99618,
+      "total": 136862,
+      "len": 136906
+    },
+    {
+      "genome": "PZ445448.1",
+      "containment": 0.7917377969922034,
+      "hit": 107134,
+      "total": 135315,
+      "len": 135345
+    },
+    {
+      "genome": "PZ445447.1",
+      "containment": 0.7734882833707503,
+      "hit": 105428,
+      "total": 136302,
+      "len": 136346
+    },
+    {
+      "genome": "PZ445446.1",
+      "containment": 0.832153026748698,
+      "hit": 112805,
+      "total": 135558,
+      "len": 135602
+    },
+    {
+      "genome": "PZ445445.1",
+      "containment": 0.7778376410629778,
+      "hit": 106836,
+      "total": 137350,
+      "len": 137380
+    },
+    {
+      "genome": "PZ445444.1",
+      "containment": 0.8324172112437691,
+      "hit": 117062,
+      "total": 140629,
+      "len": 140659
+    },
+    {
+      "genome": "PZ445443.1",
+      "containment": 0.7211744441871236,
+      "hit": 99649,
+      "total": 138176,
+      "len": 138240
+    },
+    {
+      "genome": "PZ445442.1",
+      "containment": 0.7096403103876988,
+      "hit": 99317,
+      "total": 139954,
+      "len": 140076
+    },
+    {
+      "genome": "PZ445441.1",
+      "containment": 0.7832995340790975,
+      "hit": 107764,
+      "total": 137577,
+      "len": 137623
+    },
+    {
+      "genome": "PZ445440.1",
+      "containment": 0.734508875739645,
+      "hit": 124132,
+      "total": 169000,
+      "len": 169031
+    },
+    {
+      "genome": "PZ445439.1",
+      "containment": 0.7391386197443274,
+      "hit": 125641,
+      "total": 169983,
+      "len": 170053
+    },
+    {
+      "genome": "PZ445438.1",
+      "containment": 0.8721154134549054,
+      "hit": 145386,
+      "total": 166705,
+      "len": 166773
+    },
+    {
+      "genome": "PZ445437.1",
+      "containment": 0.8465865630740507,
+      "hit": 140563,
+      "total": 166035,
+      "len": 166115
+    },
+    {
+      "genome": "PZ445436.1",
+      "containment": 0.8416828186498924,
+      "hit": 141566,
+      "total": 168194,
+      "len": 168255
+    },
+    {
+      "genome": "PZ445435.1",
+      "containment": 0.873872615410778,
+      "hit": 143884,
+      "total": 164651,
+      "len": 164714
+    },
+    {
+      "genome": "PZ445434.1",
+      "containment": 0.9189016717062377,
+      "hit": 154075,
+      "total": 167673,
+      "len": 167732
+    },
+    {
+      "genome": "PZ445433.1",
+      "containment": 0.9185927298235517,
+      "hit": 153213,
+      "total": 166791,
+      "len": 166861
+    },
+    {
+      "genome": "PZ445432.1",
+      "containment": 0.35901480792886187,
+      "hit": 38234,
+      "total": 106497,
+      "len": 106566
+    },
+    {
+      "genome": "PZ445431.1",
+      "containment": 0.11952900530574113,
+      "hit": 13562,
+      "total": 113462,
+      "len": 113509
+    },
+    {
+      "genome": "PZ445430.1",
+      "containment": 0.09470633903262499,
+      "hit": 10491,
+      "total": 110774,
+      "len": 110823
+    },
+    {
+      "genome": "PZ445429.1",
+      "containment": 0.09377763904063265,
+      "hit": 10815,
+      "total": 115326,
+      "len": 115446
+    },
+    {
+      "genome": "PZ445428.1",
+      "containment": 0.05894829097283085,
+      "hit": 6726,
+      "total": 114100,
+      "len": 114181
+    },
+    {
+      "genome": "PZ445427.1",
+      "containment": 0.09358164632917823,
+      "hit": 10683,
+      "total": 114157,
+      "len": 114196
+    },
+    {
+      "genome": "PZ445426.1",
+      "containment": 0.3784984222801482,
+      "hit": 22071,
+      "total": 58312,
+      "len": 58342
+    },
+    {
+      "genome": "PZ445425.1",
+      "containment": 0.5026649788467304,
+      "hit": 30179,
+      "total": 60038,
+      "len": 60068
+    }
+  ],
+  "L1_bacteria": [
+    {
+      "genome": "CP144640.1",
+      "containment": 0.0005223578473697598,
+      "hit": 729,
+      "total": 1395595,
+      "len": 1423784
+    },
+    {
+      "genome": "CP144637.1",
+      "containment": 0.0005573027454532943,
+      "hit": 737,
+      "total": 1322441,
+      "len": 1344845
+    },
+    {
+      "genome": "CP178401.1",
+      "containment": 0.18534708026437308,
+      "hit": 884849,
+      "total": 4774011,
+      "len": 4874951
+    },
+    {
+      "genome": "CP176489.1",
+      "containment": 0.17857402020734242,
+      "hit": 839152,
+      "total": 4699183,
+      "len": 4757451
+    },
+    {
+      "genome": "CP176484.1",
+      "containment": 0.19108063526973587,
+      "hit": 903563,
+      "total": 4728700,
+      "len": 4806979
+    },
+    {
+      "genome": "CP151063.1",
+      "containment": 0.1674160593186709,
+      "hit": 814227,
+      "total": 4863494,
+      "len": 4982011
+    },
+    {
+      "genome": "CP151009.1",
+      "containment": 0.1438938772033165,
+      "hit": 692549,
+      "total": 4812915,
+      "len": 4879697
+    },
+    {
+      "genome": "NZ_CP110635.1",
+      "containment": 0.00012954963967180109,
+      "hit": 266,
+      "total": 2053267,
+      "len": 2072002
+    },
+    {
+      "genome": "NZ_CP091521.1",
+      "containment": 0.00045067979913372496,
+      "hit": 948,
+      "total": 2103489,
+      "len": 2151969
+    },
+    {
+      "genome": "NZ_CP129674.1",
+      "containment": 0.0008171126614045705,
+      "hit": 1893,
+      "total": 2316694,
+      "len": 2359920
+    },
+    {
+      "genome": "NZ_CP129683.1",
+      "containment": 0.0008353058122194604,
+      "hit": 2026,
+      "total": 2425459,
+      "len": 2427799
+    },
+    {
+      "genome": "NZ_CP146613.1",
+      "containment": 0.0004911270290169202,
+      "hit": 571,
+      "total": 1162632,
+      "len": 1182668
+    },
+    {
+      "genome": "NZ_CP146612.1",
+      "containment": 0.0001803148513454787,
+      "hit": 317,
+      "total": 1758036,
+      "len": 1772240
+    },
+    {
+      "genome": "NZ_CP139418.1",
+      "containment": 0.0219460968905536,
+      "hit": 42643,
+      "total": 1943079,
+      "len": 1973130
+    },
+    {
+      "genome": "NZ_CP139419.1",
+      "containment": 0.027531654387989542,
+      "hit": 57304,
+      "total": 2081386,
+      "len": 2111933
+    },
+    {
+      "genome": "NZ_CP069362.1",
+      "containment": 0.00016967307008375413,
+      "hit": 406,
+      "total": 2392837,
+      "len": 2444241
+    },
+    {
+      "genome": "NZ_CP037899.1",
+      "containment": 0.00015930631912022743,
+      "hit": 349,
+      "total": 2190748,
+      "len": 2202032
+    },
+    {
+      "genome": "AP045698.1",
+      "containment": 0.0003723591315166542,
+      "hit": 630,
+      "total": 1691915,
+      "len": 1712923
+    },
+    {
+      "genome": "AP045696.1",
+      "containment": 0.0035031761172978223,
+      "hit": 6100,
+      "total": 1741277,
+      "len": 1765908
+    },
+    {
+      "genome": "AP045693.1",
+      "containment": 0.0003800690380063136,
+      "hit": 644,
+      "total": 1694429,
+      "len": 1717315
+    }
+  ],
+  "L3_plv": [
+    {
+      "genome": "JBJQNI010000036.1",
+      "containment": 7.593418025255709e-06,
+      "hit": 2,
+      "total": 263386,
+      "len": 264156
+    },
+    {
+      "genome": "JBJQNI010000037.1",
+      "containment": 8.503039836741636e-05,
+      "hit": 22,
+      "total": 258731,
+      "len": 261529
+    },
+    {
+      "genome": "JBJQNI010000038.1",
+      "containment": 7.777108082359574e-06,
+      "hit": 2,
+      "total": 257165,
+      "len": 261519
+    },
+    {
+      "genome": "JBJQNI010000039.1",
+      "containment": 5.3381075176978794e-05,
+      "hit": 13,
+      "total": 243532,
+      "len": 253222
+    },
+    {
+      "genome": "JBJQNI010000040.1",
+      "containment": 2.680375895915643e-05,
+      "hit": 5,
+      "total": 186541,
+      "len": 192026
+    },
+    {
+      "genome": "JBJQNI010000041.1",
+      "containment": 1.8427744812589837e-05,
+      "hit": 3,
+      "total": 162798,
+      "len": 188791
+    },
+    {
+      "genome": "JBJQNI010000042.1",
+      "containment": 4.9100372071708364e-05,
+      "hit": 9,
+      "total": 183298,
+      "len": 187990
+    },
+    {
+      "genome": "JBJQNI010000043.1",
+      "containment": 6.587325984805235e-05,
+      "hit": 12,
+      "total": 182168,
+      "len": 186825
+    },
+    {
+      "genome": "JBJQNI010000044.1",
+      "containment": 6.983849847228285e-05,
+      "hit": 12,
+      "total": 171825,
+      "len": 186139
+    },
+    {
+      "genome": "JBJQNI010000045.1",
+      "containment": 6.801841938797026e-05,
+      "hit": 10,
+      "total": 147019,
+      "len": 159871
+    },
+    {
+      "genome": "JBJQNI010000046.1",
+      "containment": 2.1181504310436126e-05,
+      "hit": 3,
+      "total": 141633,
+      "len": 153249
+    },
+    {
+      "genome": "JBJQNI010000047.1",
+      "containment": 3.824062531070508e-05,
+      "hit": 5,
+      "total": 130751,
+      "len": 136315
+    },
+    {
+      "genome": "JBJQNI010000048.1",
+      "containment": 5.9124617801577784e-05,
+      "hit": 7,
+      "total": 118394,
+      "len": 126427
+    },
+    {
+      "genome": "JBJQNI010000049.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 89707,
+      "len": 107302
+    },
+    {
+      "genome": "JBJQNI010000050.1",
+      "containment": 1.1125945705384958e-05,
+      "hit": 1,
+      "total": 89880,
+      "len": 91035
+    },
+    {
+      "genome": "JBJQNI010000051.1",
+      "containment": 6.574881323392113e-05,
+      "hit": 5,
+      "total": 76047,
+      "len": 78661
+    },
+    {
+      "genome": "JBJQNI010000052.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 67615,
+      "len": 72264
+    },
+    {
+      "genome": "JBJQNI010000053.1",
+      "containment": 7.530574130971745e-05,
+      "hit": 5,
+      "total": 66396,
+      "len": 66965
+    },
+    {
+      "genome": "JBJQNI010000054.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 59092,
+      "len": 59589
+    },
+    {
+      "genome": "JBJQNI010000055.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 54262,
+      "len": 54337
+    }
+  ],
+  "L4_ncldv": [
+    {
+      "genome": "PV975788.1",
+      "containment": 5.329606556600422e-05,
+      "hit": 18,
+      "total": 337736,
+      "len": 344634
+    },
+    {
+      "genome": "PZ583748.1",
+      "containment": 3.471636727932789e-05,
+      "hit": 7,
+      "total": 201634,
+      "len": 202769
+    },
+    {
+      "genome": "PZ583747.1",
+      "containment": 8.689937595385643e-05,
+      "hit": 16,
+      "total": 184121,
+      "len": 204290
+    },
+    {
+      "genome": "PZ544937.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 113258,
+      "len": 114147
+    },
+    {
+      "genome": "PZ544936.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 113257,
+      "len": 114147
+    },
+    {
+      "genome": "PV776865.1",
+      "containment": 0.0001815124765944438,
+      "hit": 19,
+      "total": 104676,
+      "len": 105818
+    },
+    {
+      "genome": "PX714921.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 191969,
+      "len": 205445
+    },
+    {
+      "genome": "PZ269517.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 111535,
+      "len": 111838
+    },
+    {
+      "genome": "PZ278399.1",
+      "containment": 5.334382428544281e-05,
+      "hit": 16,
+      "total": 299941,
+      "len": 309183
+    },
+    {
+      "genome": "PZ233446.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 97945,
+      "len": 98928
+    },
+    {
+      "genome": "PX692940.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 104850,
+      "len": 105760
+    },
+    {
+      "genome": "PX692939.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 104765,
+      "len": 105850
+    },
+    {
+      "genome": "PX692938.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 103375,
+      "len": 104267
+    },
+    {
+      "genome": "PX692937.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 103430,
+      "len": 104307
+    },
+    {
+      "genome": "PZ229822.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 111611,
+      "len": 111948
+    },
+    {
+      "genome": "PX714922.1",
+      "containment": 0.0,
+      "hit": 0,
+      "total": 189917,
+      "len": 200215
+    },
+    {
+      "genome": "PQ067562.1",
+      "containment": 2.1368499778683397e-05,
+      "hit": 7,
+      "total": 327585,
+      "len": 385464
+    },
+    {
+      "genome": "PQ067560.1",
+      "containment": 3.2076573195532375e-06,
+      "hit": 1,
+      "total": 311754,
+      "len": 340975
+    },
+    {
+      "genome": "PQ067554.1",
+      "containment": 3.419047826262639e-05,
+      "hit": 11,
+      "total": 321727,
+      "len": 349588
+    },
+    {
+      "genome": "PP681894.1",
+      "containment": 0.00024081074886340227,
+      "hit": 83,
+      "total": 344669,
+      "len": 386133
+    }
+  ]
+}

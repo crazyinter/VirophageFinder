@@ -95,6 +95,7 @@ class Trainer:
         self.patience_counter = 0
         self.global_step = 0
         self.history = {"train_loss": [], "val_metrics": []}
+        self.start_epoch = 1
 
     def _load_pretrained(self, checkpoint_path: str):
         """Load pretrained weights (from contrastive pre-training)."""
@@ -107,6 +108,49 @@ class Trainer:
         # Load with strict=False to allow missing classifier heads
         missing, unexpected = self.model.load_state_dict(state_dict, strict=False)
         print(f"Loaded pretrained checkpoint: {checkpoint_path}")
+        print(f"  Missing keys: {len(missing)}, Unexpected keys: {len(unexpected)}")
+
+    def resume_from_checkpoint(self, checkpoint_path: str):
+        """Resume interrupted training: restore trainable weights, optimizer,
+        scheduler and all loop counters so the next epoch continues in place.
+        Tolerates the older checkpoint format that did not persist history /
+        global_step explicitly.
+        """
+        checkpoint = torch.load(checkpoint_path, map_location=self.device)
+
+        # Trainable LoRA adapters + task heads (frozen backbone already on disk)
+        missing, unexpected = self.model.load_state_dict(
+            checkpoint["model_state_dict"], strict=False
+        )
+        self.optimizer.load_state_dict(checkpoint["optimizer_state_dict"])
+        self.scheduler.load_state_dict(checkpoint["scheduler_state_dict"])
+
+        completed_epoch = int(checkpoint["epoch"])
+        self.start_epoch = completed_epoch + 1
+        if "best_metric" in checkpoint:
+            self.best_metric = float(checkpoint["best_metric"])
+        else:
+            hist = checkpoint.get("history", {}).get("val_metrics", [])
+            if hist:
+                self.best_metric = max(float(m["f1"]) for m in hist)
+            else:
+                self.best_metric = float(checkpoint["metrics"]["f1"])
+        # Every epoch up to the saved one improved val F1, so no patience debt.
+        self.patience_counter = 0
+        self.global_step = int(
+            checkpoint.get(
+                "global_step",
+                self.scheduler.state_dict().get("last_epoch", 0),
+            )
+        )
+        if "history" in checkpoint:
+            self.history = checkpoint["history"]
+
+        print(f"Resumed training from: {checkpoint_path}")
+        print(
+            f"  completed epoch {completed_epoch}, start epoch {self.start_epoch}, "
+            f"best val F1 {self.best_metric:.4f}, global step {self.global_step}"
+        )
         print(f"  Missing keys: {len(missing)}, Unexpected keys: {len(unexpected)}")
 
     def train_epoch(self, epoch: int) -> float:
@@ -202,7 +246,7 @@ class Trainer:
         print(f"Device: {self.device}")
         print(f"Train batches: {len(self.train_loader)}, Val batches: {len(self.val_loader)}")
 
-        for epoch in range(1, self.epochs + 1):
+        for epoch in range(self.start_epoch, self.epochs + 1):
             start_time = time.time()
 
             # Train
@@ -264,6 +308,9 @@ class Trainer:
             "metrics": metrics,
             "config": self.config,
             "trainable_only": True,
+            "global_step": self.global_step,
+            "history": self.history,
+            "best_metric": self.best_metric,
         }
 
         if is_best:

@@ -1,0 +1,7 @@
+{
+  "policy": "flag GPD sequences with >1% canonical 31-mer shared with labeled virophage genomes",
+  "gpd_total": 142809,
+  "virophage_related": 0,
+  "kept_after_removal": 142809,
+  "related_records": []
+}

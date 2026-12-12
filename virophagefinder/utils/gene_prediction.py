@@ -24,7 +24,9 @@ def _predict_pyrodigal(
 
     coords, proteins = [], []
     for gene in _PYRODIGAL_FINDER.find_genes(sequence.encode()):
-        protein = gene.sequence()
+        # include_stop=False drops the trailing stop; the replace removes any
+        # residual internal stop marker. X (unknown residue) is a valid token.
+        protein = gene.translate(include_stop=False).replace("*", "")
         if len(protein) < min_protein_length:
             continue
         strand = "+" if gene.strand >= 0 else "-"
