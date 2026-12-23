@@ -3,9 +3,9 @@
 
 The repository ships no large binaries. This script creates the expected
 ``data/`` layout and fetches a small, publicly hosted example FASTA so the
-quick-start commands run out of the box. Large reference databases (CheckV,
-geNomad, IMG/VR) are too big to download implicitly; their locations and the
-conda packages that bundle them are printed instead.
+quick-start commands run out of the box. Large reference databases (geNomad,
+IMG/VR) are too big to download implicitly; their locations and the conda
+packages that bundle them are printed instead.
 
 Usage:
     python scripts/download_data.py --dest data
@@ -25,8 +25,6 @@ EXAMPLE_FILES = {
 # Large databases are installed through their conda packages / documented
 # download pages rather than fetched here.
 DATABASE_NOTES = [
-    ("CheckV (completeness/contamination)",
-     "conda install -c bioconda checkv; then 'checkv download_database ./checkv_db'"),
     ("geNomad (reference database)",
      "conda install -c bioconda genomad; then 'genomad download-db ./genomad_db'"),
     ("ICTV Virophage SG markers (All_markers.hmm, MCP_blast_db)",

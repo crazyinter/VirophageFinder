@@ -80,18 +80,22 @@ pip install -e ".[mamba]"
 
 ## Model weights
 
-The trained checkpoint is published on the GitHub Releases page:
-https://github.com/crazyinter/VirophageFinder/releases
+The eight-epoch checkpoint used in the manuscript is published on GitHub
+Release **v2.0**. Download the assets directly:
 
-Each release lists the available checkpoint and evaluation files directly on
-that page; download the checkpoint from the release assets rather than from a
-hard-coded file path.
+- Checkpoint (113.6 MB):
+  https://github.com/crazyinter/VirophageFinder/releases/download/v2.0/best_model_8epoch.pt
+- Evaluation bundle (metrics and prediction files):
+  https://github.com/crazyinter/VirophageFinder/releases/download/v2.0/evaluation_bundle_8ep.zip
+
+The releases page (https://github.com/crazyinter/VirophageFinder/releases) also
+lists earlier checkpoints. Save the checkpoint into the `checkpoints/` folder at
+the repository root and pass that path to the prediction script, for example
+`--checkpoint checkpoints/best_model_8epoch.pt`.
 
 The checkpoint stores the LoRA adapters and task layers; the frozen base
 weights are reconstructed from the pretrained ESM2-3B and DNABERT-S backbones
-at load time. Place the downloaded checkpoint in the `checkpoints/` folder at
-the repository root and pass its path to the prediction script with
-`--checkpoint checkpoints/best_model.pt`.
+at load time.
 
 ## (A) Inference with a trained checkpoint
 
@@ -104,7 +108,7 @@ the repository root and pass its path to the prediction script with
    ```bash
    python scripts/predict.py \
        --input my_contigs.fasta \
-       --checkpoint checkpoints/best_model.pt \
+       --checkpoint checkpoints/best_model_8epoch.pt \
        --output predictions.csv \
        --threshold 0.5
    ```
@@ -197,10 +201,6 @@ VirophageFinder/
   splitting.
 - The checkpoint, training history, and the commands above reproduce the
   training and inference pipeline end to end.
-- `reproduce/verify_masking_n.py` recovers the positive-contig count (N = 885)
-  of the controlled marker-masking experiment (Table 5) from the reported
-  percentages and the whole-test HMMER count; it uses only the Python standard
-  library.
 
 ## Citation
 
